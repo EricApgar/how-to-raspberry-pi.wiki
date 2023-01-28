@@ -4,3 +4,69 @@ Example: I have a project that needs Python 3.7.8 to run properly but the RPi on
 
 The method referenced [here](https://www.youtube.com/watch?v=QdlopCUuXxw) is the only one that seemed to work for me.
 
+## Access the terminal
+Open a terminal instance.
+
+## Run the easy installer
+```
+$ curl https://pyenv.run | bash
+```
+
+## Add pyenv to .bashrc:
+Edit the .bashrc file with the command prompt.
+```
+$ sudo nano ~/.bashrc
+```
+
+Add the following three lines to the botton of the .bashrc file:
+
+```
+export PATH="$HOME/.pyenv/bin:$PATH"
+eval "$(pyenv init --path)"
+eval "$(pyenv virtualenv-init -)"
+```
+
+## Restart the terminal
+```
+$ exec $SHELL
+```
+
+## Install system packages
+``` $ sudo apt-get install --yes libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libgdbm-dev lzma lzma-dev tcl-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev wget curl make build-essential openssl
+```
+
+## Update pyenv
+```
+$ pyenv update
+```
+
+## Install python versions
+```
+pyenv install --list
+pyenv install <Your python version>
+```
+
+Example:
+```
+pyenv install 3.7.8
+```
+
+## Set python version
+```
+pyenv local 3.7.12
+```
+or
+```
+pyenv shell 3.7.12
+```
+or
+```
+pyenv global 3.7.12
+```
+
+## To uninstall (in case you followed along and changed your mind
+```
+rm -fr ~/.pyenv
+```
+
+Remove lines from .bashrc (sudo nano ~/.bashrc) that were added previously.
