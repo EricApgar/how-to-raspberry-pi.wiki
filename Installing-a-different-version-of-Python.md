@@ -43,8 +43,8 @@ $ pyenv update
 
 ## Install python versions
 ```
-pyenv install --list
-pyenv install <Your python version>
+$ pyenv install --list
+$ pyenv install <Your python version>
 ```
 
 Example:
@@ -54,20 +54,20 @@ pyenv install 3.7.8
 
 ## Set python version
 ```
-pyenv local 3.7.12
+$ pyenv local 3.7.12
 ```
 or
 ```
-pyenv shell 3.7.12
+$ pyenv shell 3.7.12
 ```
 or
 ```
-pyenv global 3.7.12
+$ pyenv global 3.7.12
 ```
 
 ## To uninstall (in case you followed along and changed your mind
 ```
-rm -fr ~/.pyenv
+$ rm -fr ~/.pyenv
 ```
 
 Remove lines from .bashrc (sudo nano ~/.bashrc) that were added previously.
