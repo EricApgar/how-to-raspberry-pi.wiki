@@ -65,7 +65,7 @@ or
 $ pyenv global 3.7.12
 ```
 
-## To uninstall (in case you followed along and changed your mind
+## To uninstall (in case you followed along and changed your mind)
 ```
 $ rm -fr ~/.pyenv
 ```
