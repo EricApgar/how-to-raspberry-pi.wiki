@@ -42,6 +42,7 @@ C:\ <venv>\Scripts\activate.bat
 Linux:
 ```
 $ source env/bin/activate
+$ source ./.venv/bin/activate
 ```
 
 Deactivate the environment to activate a different environment, or just deactivate it.
