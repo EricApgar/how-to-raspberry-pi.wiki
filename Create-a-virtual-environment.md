@@ -44,7 +44,7 @@ Linux:
 $ source env/bin/activate
 ```
 
-Deactivate:
+Deactivate the environment to activate a different environment, or just deactivate it.
 ```
 $ deactivate
 ```
