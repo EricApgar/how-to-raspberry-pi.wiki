@@ -58,7 +58,13 @@ $ deactivate
 ```
 
 ## Create and Maintain "requirements.txt"
+The requirements.txt tracks all the libraries that are currently active for the virtual environment. If someone else clones the repo, this allows them to create a virtual environment based on the requirements.txt file. Make sure it is up to date.
 
 ```
 $ pip freeze > requirements.txt
+```
+
+If you have just cloned a repo and need to create a virtual environment from an existing requirements.txt:
+```
+$ pip install -r requirements.txt
 ```
