@@ -47,6 +47,11 @@ $ source env/bin/activate
 $ source ./.venv/bin/activate
 ```
 
+Once you have activated the environment, you should see your command terminal change to indicate that the environment is now active. There should be the name of your environment folder preceding any new commands in the terminal.
+```
+(.venv) $ <type new commands here>
+```
+
 Deactivate the environment to activate a different environment, or just deactivate it.
 ```
 $ deactivate
