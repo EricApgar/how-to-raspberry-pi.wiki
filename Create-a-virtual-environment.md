@@ -5,7 +5,7 @@ Specify the python version you need, and where the virtual environment is going 
 My traditional workflow is:
 1. Create a repo in GitHub.
 0. Clone the repo to where I want it.
-0. Create a virtual environment inside the repo.
+**0. Create a virtual environment inside the repo.**
 0. Update the "requirements.txt" as I install needed packages.
 
 ```
