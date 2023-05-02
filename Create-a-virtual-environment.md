@@ -48,3 +48,9 @@ Deactivate the environment to activate a different environment, or just deactiva
 ```
 $ deactivate
 ```
+
+## Create and Maintain "requirements.txt"
+
+```
+$ pip freeze > requirements.txt
+```
