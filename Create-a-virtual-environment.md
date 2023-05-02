@@ -13,35 +13,34 @@ $ <full path to python.exe> -m venv <full path to environment folder>
 ```
 
 Example:  
-This will make a folder with all the virtual environment files inside you current folder and call it ".venv" which is pretty standard practice.
+This will make a folder with all the virtual environment files inside you current folder.
 ```
 $ python -m venv ./.venv
 ```
 
-
+Calling it ".venv" or "env" is pretty standard practice, but you can call it whatever.
 
 ```
 $ python -m venv <path to env folder>
-```
-
-It's good practice to call the created environment folder "env".
-
-Example:
-```
 $ python -m venv "/home/pi/Desktop/MyCoolRepo/env"
+$ "/home/pi/python/python.exe" -m venv "./.venv"
 ```
 
 ## Activate the environment.
-```
-$ cd <folder right above the env folder>
-```
+Once the environment is created, it needs to be activated. Activating is different in Windows and Linux.
 
+1. Open a command prompt (or VS Code Terminal, or shell, etc.) in the directory with the virtual environment.
 Example:
 ```
 $ cd "/home/pi/Desktop/MyCoolRepo"
 ```
+0. Activate the environment.
 
-Activate:
+Windows:
+```
+C:\ <venv>\Scripts\activate.bat
+```
+Linux:
 ```
 $ source env/bin/activate
 ```
