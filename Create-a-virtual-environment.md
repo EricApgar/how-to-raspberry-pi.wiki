@@ -68,3 +68,9 @@ If you have just cloned a repo and need to create a virtual environment from an 
 ```
 $ pip install -r requirements.txt
 ```
+
+Notes:  
+List all the current installed libraries:
+```
+$ pip list
+```
