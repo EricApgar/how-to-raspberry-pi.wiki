@@ -29,12 +29,11 @@ $ "/home/pi/python/python.exe" -m venv "./.venv"
 ## Activate the environment.
 Once the environment is created, it needs to be activated. Activating is different in Windows and Linux.
 
-1. Open a command prompt (or VS Code Terminal, or shell, etc.) in the directory with the virtual environment.
-Example:
+Open a command prompt (or VS Code Terminal, or shell, etc.) in the directory with the virtual environment.
 ```
 $ cd "/home/pi/Desktop/MyCoolRepo"
 ```
-0. Activate the environment.
+Activate the environment.
 
 Windows:
 ```
