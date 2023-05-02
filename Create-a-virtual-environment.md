@@ -37,10 +37,12 @@ Activate the environment.
 
 Windows:
 ```
-C:\ <venv>\Scripts\activate.bat
+C:\ <name of env folder>\Scripts\activate.bat
+C:\ .\venv\Scripts\activate.bat
 ```
 Linux:
 ```
+$ source <name of env folder>/bin/activate
 $ source env/bin/activate
 $ source ./.venv/bin/activate
 ```
