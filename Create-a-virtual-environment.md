@@ -12,9 +12,10 @@ My traditional workflow is:
 $ <full path to python.exe> -m venv <full path to environment folder>
 ```
 
-Example:
+Example:  
+This will make a folder with all the virtual environment files inside you current folder and call it ".venv" which is pretty standard practice.
 ```
-$ python -m venv <path to env folder>
+$ python -m venv ./.venv
 ```
 
 
