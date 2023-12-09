@@ -59,7 +59,7 @@ Run the Raspberry Pi Imager. There are some initial settings (described below) t
 
 \**Make sure to choose an OS that is compatible with your hardware. Certain models have different architecture requirements (i.e. 32 vs. 64 bit).
 
-![RaspberryPiZero2W](/Images/FirstTimeSetup/ImagerHome.PNG)
+![RaspberryPiZero2W](./Images/FirstTimeSetup/ImagerHome.PNG)
 
 ### Additional Settings:
 Installing the OS is a good opportunity to change some useful settings from the defaults. Navigate to these additional settings by working your way through the Installer menus. It should be fairly obvious as you go through the installer steps where the opportunities to change some defaults are.
