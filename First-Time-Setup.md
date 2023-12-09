@@ -59,7 +59,7 @@ Run the Raspberry Pi Imager. There are some initial settings (described below) t
 
 \**Make sure to choose an OS that is compatible with your hardware. Certain models have different architecture requirements (i.e. 32 vs. 64 bit).
 
-![RaspberryPiZero2W](./Images/FirstTimeSetup/ImagerHome.PNG)
+![ImagerHome](./Images/FirstTimeSetup/ImagerHome.PNG)
 
 ### Additional Settings:
 Installing the OS is a good opportunity to change some useful settings from the defaults. Navigate to these additional settings by working your way through the Installer menus. It should be fairly obvious as you go through the installer steps where the opportunities to change some defaults are.
@@ -73,7 +73,7 @@ Installing the OS is a good opportunity to change some useful settings from the 
 
 Some of these settings (**bolded**) are needed for connecting to the RPi in "headless" mode (without connecting a monitor or keyboard). If you plan on connecting to the RPi with a plug-in keyboard and monitor, then you could always change these later in normal menu settings.
 
-![RaspberryPiZero2W](/Images/FirstTimeSetup/ImagerOsCustomization.PNG)
+![ImagerOsCustomization](./Images/FirstTimeSetup/ImagerOsCustomization.PNG)
 
 ## Finish the Installer:
 Start the flashing after adjusting all the settings as needed. It can take around 10 minutes to finish.
