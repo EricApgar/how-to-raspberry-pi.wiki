@@ -2,7 +2,7 @@
 Your memory card and Raspberry Pi (RPi) are good to go and you're ready to power on the RPi and get started.
 
 # Power Supply:
-Don't skimp on the power supply. The RPi connects to power via either a micro-usb or a USB C power cable. The RPi requires a suprising amount of current when running at full blast. If you're using a generic power supply, its possible that the current draw isn't high enough. If it's too low, the RPi will notice and will either not turn on, will appear to turn on but not really connect to anything, may turn on and give a power warning in the boot up screen, or may do something else faulty.
+Don't skimp on the power supply. The RPi connects to power via either a micro-usb or a USB C power cable. The RPi requires a suprising amount of current when running at full blast. If you're using a generic power supply (like a phone charger), its possible that the current supply isn't high enough. If it's too low, the RPi will notice and will either not turn on, will appear to turn on but not really connect to anything, may turn on and give a power warning in the boot up screen, or may do something else faulty.
 
 Most power adapters have the Amp rating on the adapter in tiny text. 2.5 Amps is okay for most older Pi's (RPi Zero and some older models) but 3 Amps is suggested for the RPi 4, and 5 Amps is suggested for the RPi 5. It may be difficult to find a generic 5 Amp power supply because sometimes they are less common, and also sometimes labeled by Watts instead of Amps. A 27 Watt power supply should be around 5 Amps for a RPi. The other option is to buy an official RPi Model 5 power supply.
 
