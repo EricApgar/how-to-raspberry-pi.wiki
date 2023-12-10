@@ -51,7 +51,7 @@ Download [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 Open a session of PuTTY. 
 
-![image](.\Images\FirstTimeConnecting\PuTTY.png)
+![image](./Images/FirstTimeConnecting/PuTTY.png)
 
 Enter the IP address for the Host Name (making sure that the "Connection Type" is SSH) and then hit "Open". It may hit you with some warning about the security of the device. Select "Connect Once" if this pops up - we should only need to connect via PuTTY this one time.
 
