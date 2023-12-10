@@ -1,5 +1,5 @@
 # Introduction
-Lets assume that at this point, you have a Raspberry Pi (RPi) of some model and that you want get to the point where you can connect to it and start messing around. 
+Lets assume that at this point, you have a Raspberry Pi (RPi) of some model and that you want actually start doing things with it. 
 
 To do this, you will need to install a compatible operating system onto a micro SD card and then insert that into the RPi.
 
