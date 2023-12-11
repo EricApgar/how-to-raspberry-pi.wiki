@@ -12,3 +12,9 @@ pi@raspberrypi:~ $ sudo apt-get upgrade
 ```
 pi@raspberrypi:~ $ sudo raspi-config
 ```
+
+### Get IP Address:
+```
+pi@raspberrypi:~ $ ifconfig
+```
+The "wlan0" section should list the IP address.
