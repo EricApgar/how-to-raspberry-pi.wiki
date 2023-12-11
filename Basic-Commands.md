@@ -14,14 +14,14 @@ pi@raspberrypi:~ $ sudo raspi-config
 ```
 
 ### Get IP Address:
+The "wlan0" section should list the IP address.
 ```
 pi@raspberrypi:~ $ ifconfig
 ```
-The "wlan0" section should list the IP address.
 
 ### Get Hardware Info:
+Which version of the RPi this is (i.e. RPi 4B, 2 GB), and other hardware info.
 ```
 pi@raspberrypi:~ $ cat /proc/cpuinfo
 ```
-Which version of the RPi this is (i.e. RPi 4B, 2 GB), and other hardware info.
 
