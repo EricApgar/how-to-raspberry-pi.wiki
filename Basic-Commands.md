@@ -18,3 +18,9 @@ pi@raspberrypi:~ $ sudo raspi-config
 pi@raspberrypi:~ $ ifconfig
 ```
 The "wlan0" section should list the IP address.
+
+### Get Hardware Info:
+```
+pi@raspberrypi:~ $ cat /proc/cpuinfo
+```
+
