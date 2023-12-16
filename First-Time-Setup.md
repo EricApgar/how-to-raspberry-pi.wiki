@@ -45,9 +45,10 @@ Download [here](https://www.raspberrypi.com/software/). This is the RPi Foundati
 Connect the micro SD card to your computer using the micro SD card to USB adapter.
 
 ## Use Raspberry Pi Imager to Install the OS:
+Run the Raspberry Pi Imager.
 
 ### General Settings:
-Run the Raspberry Pi Imager. There are some initial settings (described below) that you must enter.
+There are some initial settings (described below) that you must enter.
 
 | Setting | Description |
 |-|-|
