@@ -21,7 +21,10 @@ There are 2 main options to connect.
     * You don't need to plug in mouse or keyboard or anything other than power.
     * It's nice because you don't have to keep switching between your main computer and the RPi if you need constant access to both.
     * It will likely be a little bit laggy because even the best Remote Desktop Connections never seem to work super smoothly.
-        * This lag is annoying but tolerable for most things I do, and is worth being able to use your single main computer to do all the work in my mind.
+        * This lag is annoying but tolerable for most things I do, and is worth being able to use your single main computer to do all the work in 
+my mind.
+        * The more modern and powerful your RPi model is, the less lag there appears to be.
+            * Lag on the RPi Zero W Model 2 was noticeable, but on Model 4B was practically non-existent.
 
 If you connect via peripherals, simply plug in all your items, connect the RPi to power, and log on using the username and password you set when configuring the OS in Raspberry Pi Imager.
 
