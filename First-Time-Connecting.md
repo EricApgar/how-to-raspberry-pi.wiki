@@ -1,5 +1,5 @@
 # Introduction:
-Your memory card and Raspberry Pi (RPi) are good to go and you're ready to power on the RPi and get started.
+Your memory card and Raspberry Pi (RPi) are good to go and you're ready to power on the RPi and get started. By the end of this page, you should be able to log in have access to the RPi main menu.
 
 ### Side Note:
 Adafruit has a really nice guide with some overall RPi health information [here](https://learn.adafruit.com/raspberry-pi-care-and-troubleshooting/do-this-first). It has details on troubleshooting the RPi when it's not booting correctly, first time connection (which has overlap with this guide) etc.
