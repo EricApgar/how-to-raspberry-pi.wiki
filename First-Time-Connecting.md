@@ -1,6 +1,9 @@
 # Introduction:
 Your memory card and Raspberry Pi (RPi) are good to go and you're ready to power on the RPi and get started.
 
+### Side Note:
+Adafruit has a really nice guide with some overall RPi health information [here](https://learn.adafruit.com/raspberry-pi-care-and-troubleshooting/do-this-first). It has details on troubleshooting the RPi when it's not booting correctly, first time connection (which has overlap with this guide) etc.
+
 # Power Supply:
 Don't skimp on the power supply. The RPi connects to power via either a micro-usb or a USB C power cable (depending on model). The RPi requires a suprising amount of current when running at full blast. If you're using a generic power supply (like a phone charger), it's possible that the current supply isn't high enough. If it's too low, the RPi will notice and will either not turn on, will appear to turn on but not really connect to anything, may turn on and give a power warning in the boot up screen, or may do something else faulty.
 
