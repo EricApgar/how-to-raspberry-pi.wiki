@@ -25,3 +25,11 @@ Which version of the RPi this is (i.e. RPi 4B, 2 GB), and other hardware info.
 pi@raspberrypi:~ $ cat /proc/cpuinfo
 ```
 
+### Generate an SSH Key:
+```
+ssh-keygen -t rsa
+```
+If for some reason ssh isn't installed (should be installed by default on Raspberry Pi OS) the install ssh:
+```
+sudo apt install ssh
+```
