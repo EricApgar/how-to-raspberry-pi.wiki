@@ -38,3 +38,8 @@ ssh-keygen -t rsa
 It will likely prompt for a location to store the key and a password for the key. You can hit enter several times to keep the default file location (/home/pi/.ssh/) and have no password on the ssh key (recommended).
 
 If you are trying to enable ssh cloning via GitHub, open up the created "id_rsa.pub" file and copy paste the generate key contents into a newly created ssh key on GitHub.
+
+### Activate a python virtual environment:
+```
+./.venv/bin/activate
+```
