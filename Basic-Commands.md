@@ -29,7 +29,7 @@ pi@raspberrypi:~ $ cat /proc/cpuinfo
 ```
 ssh-keygen -t rsa
 ```
-It will likely prompt for a location to store the key and a password for the key. You can hit enter several times to keep the default file location and have no password on the ssh key (recommended).
+It will likely prompt for a location to store the key and a password for the key. You can hit enter several times to keep the default file location (/home/pi/.ssh/) and have no password on the ssh key (recommended).
 
 If for some reason ssh isn't installed (should be installed by default on Raspberry Pi OS) the install ssh:
 ```
