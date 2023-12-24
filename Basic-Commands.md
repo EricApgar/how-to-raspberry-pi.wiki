@@ -43,3 +43,8 @@ If you are trying to enable ssh cloning via GitHub, open up the created "id_rsa.
 ```
 source ./.venv/bin/activate
 ```
+
+### Default Location of Python Installation:
+```
+/usr/bin/python3.X
+```
