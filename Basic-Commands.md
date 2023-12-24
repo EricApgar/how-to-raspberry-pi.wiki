@@ -41,5 +41,5 @@ If you are trying to enable ssh cloning via GitHub, open up the created "id_rsa.
 
 ### Activate a python virtual environment:
 ```
-./.venv/bin/activate
+source ./.venv/bin/activate
 ```
