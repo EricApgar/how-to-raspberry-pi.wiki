@@ -37,12 +37,26 @@ It will likely prompt for a location to store the key and a password for the key
 
 If you are trying to enable ssh cloning via GitHub, open up the created "id_rsa.pub" file and copy paste the generate key contents into a newly created ssh key on GitHub.
 
+### Create a python virtual environment:
+
+The generic format for creating a new environment using "venv" (venv is an environment creator package included in the standard library).
+```
+<full path to python.exe> -m venv <full path to new virtual environment>
+```
+
+You can use the python system variable to specify the python version, or point to the executable for the specific python version (if you have multiple installed).
+```
+python -m venv ./.venv  # Creates a folder ".venv" with all the virtual environment files.
+/usr/bin/python -m venv ./.python_env  # Creates a folder "python_env" with all the virtual environment files.
+```
+
 ### Activate a python virtual environment:
+This assumes that you have made a virtual environment (as a folder 
 ```
 source ./.venv/bin/activate
 ```
 
-### Find Default Location of Python Installation:
+### Find default location of python installation:
 This takes advantage of the fact that the system variable "python" should correspond to the default installed python version. If you mess with this variable (for instance to set "python" to a newer version of python than the installed version), this location could change.
 ```
 which python
