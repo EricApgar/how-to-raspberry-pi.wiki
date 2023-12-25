@@ -10,6 +10,8 @@ The "update" command updates the system's list of all the most current packages.
 The "upgrade" command actually installs the most current packages based on the updated list.
 
 ### Open System Configuration:
+This is the menu where some core features are organized (i.e. ssh, enabling VNC, password settings, account settings, etc.).
+
 ```
 pi@raspberrypi:~ $ sudo raspi-config
 ```
