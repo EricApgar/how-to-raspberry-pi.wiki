@@ -1,6 +1,4 @@
-# Basic Commands:
-
-Here is a list of useful command line commands.
+Here are some useful basic command line commands. Since the Raspberry Pi OS is linux based, all of these are also in effect linux based commands.
 
 ### Update the RPi OS:
 ```
@@ -44,7 +42,8 @@ If you are trying to enable ssh cloning via GitHub, open up the created "id_rsa.
 source ./.venv/bin/activate
 ```
 
-### Default Location of Python Installation:
+### Find Default Location of Python Installation:
+This takes advantage of the fact that the system variable "python" should correspond to the default installed python version. If you mess with this variable (for instance to set "python" to a newer version of python than the installed version), this location could change.
 ```
-/usr/bin/python3.X
+which python
 ```
