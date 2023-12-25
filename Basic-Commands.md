@@ -56,9 +56,14 @@ python -m venv ./.venv  # Creates a folder ".venv" with all the virtual environm
 ```
 
 ### Activate a python virtual environment:
-This assumes that you have made a virtual environment (as a folder 
+This assumes that you have already made a virtual environment (as a folder called ".venv").
 ```
 source ./.venv/bin/activate
+```
+
+### Deactivate a python virtual environment.
+```
+deactivate
 ```
 
 ### Find default location of python installation:
