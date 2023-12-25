@@ -2,9 +2,12 @@ Here are some useful basic command line commands. Since the Raspberry Pi OS is l
 
 ### Update the RPi OS:
 ```
-pi@raspberrypi:~ $ sudo apt-get update
-pi@raspberrypi:~ $ sudo apt-get upgrade
+pi@raspberrypi:~ $ sudo apt update
+pi@raspberrypi:~ $ sudo apt upgrade
 ```
+
+The "update" command updates the list of all the most current packages.
+The "upgrade" command actually installs the most current packages based on the updated list.
 
 ### Open System Configuration:
 ```
