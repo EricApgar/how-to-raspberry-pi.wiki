@@ -2,6 +2,20 @@ How to install a specific version of Python to the RPi.
 
 Example: I have a project that needs Python 3.7.8 to run properly but the RPi only comes with Python 3.9.2 by default. How do I install and use Python 3.7.8?
 
+# pyenv Method:
+[Great intro to pyenv](https://realpython.com/intro-to-pyenv/).
+
+## Install dependencies:
+These are the packages that you need to build python from source (which is what pyenv does).
+```
+sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
+```
+
+## Install pyenv:
+```
+curl https://pyenv.run | bash
+```
+
 ## TODO:
 On Windows, this is a trivial process. You go to the Python Foundation website, download and install the specific version of Python you need, and you're done. A folder with the python .exe for that version and all associated files is made at the same location all your other python packages are created. On Linux (RPi) I feel like it should be just as easy, but it just doesn't seem that way. 
 
