@@ -21,9 +21,9 @@ $ python -m venv ./.venv
 Calling it ".venv" or "env" is pretty standard practice, but you can call it whatever.
 
 ```
-$ python -m venv <path to env folder>
-$ python -m venv "/home/pi/Desktop/MyCoolRepo/env"
-$ "/home/pi/python/python.exe" -m venv "./.venv"
+$ python -m venv <path to env folder>  # Generic command.
+$ python -m venv "/home/pi/Desktop/MyCoolRepo/env"  # Example 1.
+$ "/home/pi/python/python.exe" -m venv "./.venv"  # Example 2.
 ```
 
 ## Activate the environment.
