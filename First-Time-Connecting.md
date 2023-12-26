@@ -93,7 +93,7 @@ pi@raspberrypi:~ $ sudo raspi-config
 
 ### Install a VNC Viewer on your main computer:
 
-Download and install a VNC Viewer application. There's several out there - haven't tested them all but [Real VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) has always decently for my needs. Copying files between the RPi and the desktop is a little more complicated than it needs to be but I haven't bothered to switch to a different app so far. 
+Download and install a VNC Viewer application. There's several out there - haven't tested them all but [Real VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) has always worked decently for my needs. Copying files between the RPi and the desktop is a little more complicated than it needs to be but I haven't bothered to switch to a different app so far. 
 
 **Note:** There is an option to download the VNC Viewer for Windows or for Raspberry Pi at the link above. Download whatever version OS your main (non-RPi) computer is, as this is the machine that will be running the app to connect to the RPi.
 
