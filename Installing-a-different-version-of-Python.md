@@ -13,9 +13,16 @@ https://github.com/pyenv/pyenv?tab=readme-ov-file#unixmacos
 
 
 ## Install dependencies:
-These are the packages that you need to build python from source (which is what pyenv does).
+These are the packages that you need to build python from source (which are what pyenv will use).
+
+Threw an error about something.
 ```
 sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
+```
+
+Worked:
+```
+sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev openssl libgdbm-dev lzma lzma-dev tcl-dev libxml2-dev libxmlsec1-dev
 ```
 
 ## Install pyenv:
