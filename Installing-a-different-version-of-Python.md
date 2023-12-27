@@ -15,15 +15,17 @@ https://github.com/pyenv/pyenv?tab=readme-ov-file#unixmacos
 ## Install dependencies:
 These are the packages that you need to build python from source (which are what pyenv will use).
 
-Threw an error about something.
+Threw an error about something. This command is from the intro to pyenv from RealPython [here](https://realpython.com/intro-to-pyenv/).
 ```
 sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
 ```
 
-Worked:
+Worked. This command list is from Sam Westby's [site](https://www.samwestby.com/tutorials/rpi-pyenv) with similar instructions.
 ```
 sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev openssl libgdbm-dev lzma lzma-dev tcl-dev libxml2-dev libxmlsec1-dev
 ```
+
+I still haven't figure out why one works and the other tossed an error. They're pretty similar and share a lot of overlap from the two commands.
 
 ## Install pyenv:
 ```
