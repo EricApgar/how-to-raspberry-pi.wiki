@@ -51,8 +51,25 @@ echo ''[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.ba
 echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
 ```
 
+## Restart the shell:
+```
+exec $SHELL
+```
 
+## Update pyenv:
+```
+pyenv update
+```
 
+## See available versions of Python:
+```
+pyenv install --list
+```
+
+## Install version of Python:
+```
+pyenv install 3.10.13
+```
 
 ## TODO:
 On Windows, this is a trivial process. You go to the Python Foundation website, download and install the specific version of Python you need, and you're done. A folder with the python .exe for that version and all associated files is made at the same location all your other python packages are created. On Linux (RPi) I feel like it should be just as easy, but it just doesn't seem that way. 
