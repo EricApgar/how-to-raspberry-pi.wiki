@@ -86,3 +86,13 @@ This takes advantage of the fact that the system variable "python" should corres
 ```
 pi@raspberrypi:~ $ which python
 ```
+
+### List all available audio recording devices:
+```
+pi@raspberrypi:~ $ arecord --list-devices
+```
+
+### List all available audio playback devices:
+```
+pi@raspberrypi:~ $ aplay --list-devices
+```
