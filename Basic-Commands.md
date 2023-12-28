@@ -1,4 +1,6 @@
-Here are some useful basic command line commands. Since the Raspberry Pi OS is linux based, all of these are also in effect linux based commands.
+Raspberry Pi OS is based on the Debian Linux Distribution. As a result, most commands that work for Debian Linux should work on the RPi (this is good to keep in mind when googling how to do something).
+
+Here are some useful command line commands.
 
 ### Update the RPi OS:
 ```
