@@ -80,6 +80,31 @@ pyenv install --list
 pyenv install 3.10.13
 ```
 
+## Create Virtual Environment:
+```
+pyenv virtualenv <python-version> <env-name>
+```
+
+## Activate Virtual Environment:
+```
+pyenv activate <env-name>
+```
+
+## Dectivate Virtual Environment:
+```
+pyenv deactivate
+```
+
+## List all Virtual Environments:
+```
+pyenv virtualenvs
+```
+
+## Delete Virtual Environment:
+```
+pyenv virtualenv-delete <env-name>
+```
+
 ## TODO:
 On Windows, this is a trivial process. You go to the Python Foundation website, download and install the specific version of Python you need, and you're done. A folder with the python .exe for that version and all associated files is made at the same location all your other python packages are created. On Linux (RPi) I feel like it should be just as easy, but it just doesn't seem that way. 
 
