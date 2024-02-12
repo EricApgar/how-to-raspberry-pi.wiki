@@ -35,7 +35,7 @@ curl https://pyenv.run | bash
 ## Setup bash terminals to handle pyenv.
 From the pyenv github:
 
-"Stock Bash startup files vary widely between distributions in which of them source which, under what circumstances, in what order and what additional configuration they perform. As such, the most reliable way to get Pyenv in all environments is to append Pyenv configuration commands to both .bashrc (for interactive shells) and the profile file that Bash would use (for login shells).
+"Stock Bash startup files vary widely between distributions in which of them source which, under what circumstances, in what order and what additional configuration they perform. As such, the most reliable way to get Pyenv in all environments is to append Pyenv configuration commands to both .bashrc (for interactive shells) and the profile file that Bash would use (for login shells)."
 
 First, add the commands to ~/.bashrc by running the following in your terminal:
 ```
