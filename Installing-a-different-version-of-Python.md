@@ -80,6 +80,11 @@ pyenv install --list
 pyenv install 3.10.13
 ```
 
+## See all installed versions of Python:
+```
+pyenv versions
+```
+
 ## Create Virtual Environment:
 ```
 pyenv virtualenv <python-version> <env-name>
