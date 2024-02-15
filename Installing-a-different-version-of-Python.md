@@ -75,7 +75,12 @@ pyenv update
 pyenv install --list
 ```
 
-## Install version of Python:
+## Install specific version of Python:
+```
+pyenv install <python-version>
+```
+
+Example:
 ```
 pyenv install 3.10.13
 ```
@@ -88,6 +93,11 @@ pyenv versions
 ## Create Virtual Environment:
 ```
 pyenv virtualenv <python-version> <env-name>
+```
+
+Example:
+```
+pyenv virtualenv 3.10.13 myEnv
 ```
 
 ## Activate Virtual Environment:
