@@ -94,11 +94,13 @@ pyenv virtualenv <python-version> <env-name>
 ```
 pyenv activate <env-name>
 ```
+After activating, you should see the name of the environment appear in the shell next to the user identifier: (myEnv) pi@raspberrypi:~ $
 
-## Dectivate Virtual Environment:
+## Deactivate Virtual Environment:
 ```
 pyenv deactivate
 ```
+Sometimes the virtual environment identifier, ex: (myEnv), fails to disappear when the environment is deactivated. Restarting the shell (described above) should fix this problem.
 
 ## List all Virtual Environments:
 ```
