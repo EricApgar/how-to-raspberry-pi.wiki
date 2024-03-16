@@ -8,3 +8,5 @@ This guide is my own database of knowledge for setting up and using a Raspberry 
 
 The Raspberry Pi Foundation has an excellent beginner's guide to the first time setup [here](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up/0).
 
+- [ ] Test
+- [x] Test
