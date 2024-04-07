@@ -41,6 +41,11 @@ To actually use your RPi, you will need to load an OS onto the micro SD card, an
 ## Download and Install "Raspberry Pi Imager": 
 Download [here](https://www.raspberrypi.com/software/). This is the RPi Foundation's software to flash an OS onto a memory card. It gives you several OS options and an easy process to install everything.
 
+On Linux, you can also just run the following to install it:
+```
+~$ sudo apt install rpi-imager
+```
+
 ## Connect the micro SD card to Computer:
 Connect the micro SD card to your computer using the micro SD card to USB adapter.
 
