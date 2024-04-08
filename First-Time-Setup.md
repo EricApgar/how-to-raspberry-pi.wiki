@@ -43,7 +43,7 @@ Download [here](https://www.raspberrypi.com/software/). This is the RPi Foundati
 
 On Linux, you can also just run the following to install it:
 ```
-~$ sudo apt install rpi-imager
+sudo apt install rpi-imager
 ```
 
 ## Connect the micro SD card to Computer:
