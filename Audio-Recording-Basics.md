@@ -3,12 +3,13 @@
 How to setup and use audio recording devices on the RPi.
 
 ### Setup Recording Device:
-Select the speaker HAT by running:
+Run alsamixer to open the menu for audio devices.
 ```
 alsamixer
 ```
-and choosing the right sound card for recording device using the F keys and menu options.
+Select the right sound card for recording (F3) and playback (F4) by selecting device (F6) and using the arrow/enter keys.
 
+Once you have selected the right card, be sure to turn 
 
 ### TODO: Add instructions for recording and then playing a test .wav file.
 This would be using arecord.
