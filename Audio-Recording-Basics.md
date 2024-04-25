@@ -9,7 +9,11 @@ alsamixer
 ```
 Select the right sound card for recording (F3) and playback (F4) by selecting device (F6) and using the arrow/enter keys.
 
-Once you have selected the right card, be sure to turn 
+Once you have selected the right card, be sure to turn up the gain for playback, otherwise you may plug into the HAT with headphones and hear nothing when you attempt to play something.
+
+```
+aplay -D plughw:1,0 your-audio-file.wav
+```
 
 ### TODO: Add instructions for recording and then playing a test .wav file.
 This would be using arecord.
