@@ -1,6 +1,27 @@
-# THIS PAGE IS WORK IN PROGRESS
+## THIS PAGE IS WORK IN PROGRESS
 
-How to setup and use audio recording devices on the RPi.
+# Introduction:
+Many Raspberry Pi projects require you to record and playback audio. For basic audio playback, the standard full size RPi (non-Zero model) has a 3.5 mm audio jack on the board, but for recording audio you need a HAT (Hardware Attached on Top), or a USB connected microphone. Setting up any attached device to work with your project sometimes requires more effort than simply plugging the device in which is what this section will discuss.
+
+# Check all Connected Devices
+Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
+
+## List all playback devices.
+```
+aplay --list-devices
+```
+
+## List all recording devices.
+```
+arecord --list-devices
+```
+
+Audio devices are listed with a "card number". 
+
+![Alsa Mixer](./Images/AudioDevicesSetup/alsamixer.png)
+![List Playback HW](./Images/AudioDevicesSetup/playback-devices.png)
+
+# Hardware Recording Options
 
 ### Setup Recording Device:
 Run alsamixer to open the menu for audio devices.
