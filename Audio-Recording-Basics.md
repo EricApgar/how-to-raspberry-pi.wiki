@@ -3,7 +3,7 @@
 # Introduction:
 Many Raspberry Pi projects require you to record and playback audio. For basic audio playback, the standard full size RPi (non-Zero model) has a 3.5 mm audio jack on the board, but for recording audio you need a HAT (Hardware Attached on Top), or a USB connected microphone. Setting up any attached device to work with your project sometimes requires more effort than simply plugging the device in which is what this section will discuss.
 
-# Check all Connected Devices
+# Check Currently Connected Devices
 Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
 
 ## List all playback devices.
@@ -16,12 +16,34 @@ aplay --list-devices
 arecord --list-devices
 ```
 
-Audio devices are listed with a "card number". 
-
-![Alsa Mixer](./Images/AudioDevicesSetup/alsamixer.PNG)
 ![List Playback HW](./Images/AudioDevicesSetup/playback-devices.PNG)
 
-# Hardware Recording Options
+
+![Alsa Mixer](./Images/AudioDevicesSetup/alsamixer.PNG)
+
+
+# Soundcard Hardware
+There are a fair amount of options for sound recording hardware since you can connect microphones through USB.  Decent microphones that can provide quality enough audio at the typical "room-sized" distance for a good price are suprisingly difficult to find. Below are two options for microphone RPi HAT's.
+
+**TODO:** Connecting and using USB microphones. This might just be plug and play.
+
+### Note:
+Both the Seeed Studio and Adafruit HAT's seem to be based on the same architecture and seem to work with the same driver software. Their user guides may vary slightly, and they point to slightly different branches of the driver repo but I believe they are basically the same card under the hood with some minor cosmetic and functional differences. The installation instructions should cover the basics and be applicable to both cards.
+
+## Seeed Studio 2-mic HAT
+Seeed Studio has several HAT's with an increasing number of microphones and capability. The cheapest and smallest is the 2-mic HAT.
+
+**TODO:** Attach datasheet so you know what pins are free when you plug in.
+
+### Links:
+* [Seeed Studio HAT](https://www.seeedstudio.com/ReSpeaker-2-Mics-Pi-HAT.html)  
+* [Seeed Studio HAT Wiki](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/)
+
+## Adafruit 2-mic Voice Bonnet
+
+### Links:
+* [Adafruit HAT](https://www.adafruit.com/product/4757)  
+* [Adafruit HAT Setup Guide](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup)
 
 ### Setup Recording Device:
 Run alsamixer to open the menu for audio devices.
