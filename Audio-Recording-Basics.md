@@ -18,8 +18,8 @@ arecord --list-devices
 
 Audio devices are listed with a "card number". 
 
-![Alsa Mixer](./Images/AudioDevicesSetup/alsamixer.png)
-![List Playback HW](./Images/AudioDevicesSetup/playback-devices.png)
+![Alsa Mixer](./Images/AudioDevicesSetup/alsamixer.PNG)
+![List Playback HW](./Images/AudioDevicesSetup/playback-devices.PNG)
 
 # Hardware Recording Options
 
