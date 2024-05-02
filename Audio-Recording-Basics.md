@@ -16,14 +16,46 @@ aplay --list-devices
 arecord --list-devices
 ```
 
+This command will display all capture hardware devices connected to your system. The output typically looks something like this:
+```
+**** List of CAPTURE Hardware Devices ****
+card 0: ALSA [bcm2835 ALSA], device 0: bcm2835 ALSA [bcm2835 ALSA]
+  Subdevices: 7/7
+  Subdevice #0: subdevice #0
+card 1: seeed2micvoicec [seeed-2mic-voicecard], device 0: bcm2835-i2s-wm8960-hifi wm8960-hifi-0 [bcm2835-i2s-wm8960-hifi wm8960-hifi-0]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 2: Device [USB Audio Device], device 0: USB Audio [USB Audio]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+```
+
 ![List Playback HW](./Images/AudioDevicesSetup/playback-devices.PNG)
 
+Each line under "List of CAPTURE Hardware Devices" represents a device that can be used for recording. The information includes the card number and device number.
+
+## Specify the Recording Device
+Once you've identified the correct device from the list, you can specify it in arecord using the --device option. The general format to specify the device is:
+```
+--device=hw:<card>,<device>
+```
+Where <card> and <device> are the numbers corresponding to the card and device you want to use from the arecord --list-devices output.
+
+## Example:
+If you want to use the "seeed-2mic-voicecard" from the example output above, which is card 1, device 0, you would use:
+```
+arecord --device=hw:1,0
+```
 
 ![Alsa Mixer](./Images/AudioDevicesSetup/alsamixer.PNG)
 
+## Additional Parameters:
+When recording, you can also specify other parameters such as the format (-f), rate (-r), and channel (-c). Here is an example of recording with these specifications:
+
+
 
 # Soundcard Hardware
-There are a fair amount of options for sound recording hardware since you can connect microphones through USB.  Decent microphones that can provide quality enough audio at the typical "room-sized" distance for a good price are suprisingly difficult to find. Below are two options for microphone RPi HAT's.
+There are a fair amount of options for sound recording hardware since you can connect microphones through USB.  Decent microphones that can provide quality enough audio at the typical "room-sized" distance for a good price are surprisingly difficult to find. Below are two options for microphone RPi HAT's.
 
 **TODO:** Connecting and using USB microphones. This might just be plug and play.
 
