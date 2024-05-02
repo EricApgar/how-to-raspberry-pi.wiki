@@ -23,10 +23,35 @@ Seeed Studio has several HAT's with an increasing number of microphones and capa
 * [Adafruit HAT](https://www.adafruit.com/product/4757)  
 * [Adafruit HAT Setup Guide](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup)
 
-## Setup Recording Device
+# Setup Recording Device
 Make sure the RPi is powered OFF before connecting the HAT to the RPi. For connecting a USB microphone it probably doesn't matter as much but it's best practice with a HAT to connect before powering on.
 
 The audio HAT's will have a seperate input for power. The HAT will likely only require its own power source if you are using it to drive speakers or some other power hungry option. For recording audio, you're probably fine leaving this disconnected and letting the HAT get its power through the GPIO pins. If you are encountering issues where the RPi doesn't seem to be turning on, or is shutting off during operation, try powering the HAT independently.
+
+## Install the HAT Drivers
+The Hin Tak repo seems to still be making current changes and support for the Respeaker Sound Cards (by Seeed Studio). I recommend the instructions on their [repo](https://github.com/HinTak/seeed-voicecard).
+
+As a secondary, Adafruit has instructions for the sound card they sell which seems to be the same basic card (at least physically) and their [instructions](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup) also look the same (because I think it's the same drivers which supports the idea that the sound cards are the same).
+
+[Instructions from Seeed](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT_Raspberry/) are the third resource for posterity and information but the last time their GitHub was updated was 2021 which is not encouraging.
+
+Connect the HAT to the RPi. Make sure that the HAT is connected properly in orientation and that the pins are all lined up (it's suprisingly easy to be offset by a pin or two). **Make sure that the HAT is powered** (not from the RPi, but from another external power source, like where the RPi draws power from).
+
+### Install the HAT drivers.
+```
+git clone https://github.com/HinTak/seeed-voicecard
+cd seeed-voicecard
+sudo ./install.sh
+sudo reboot now
+```
+
+Once rebooted, check to make sure the HAT shows up. This should list all available sound recording devices.
+```
+arecord -l
+```
+
+You should see something like "seeed2micvoicec" listed under the recording devices.
+
 
 # Sound Recording Basics
 Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
@@ -397,28 +422,5 @@ Here are some steps to troubleshoot and potentially resolve this issue:
 
 These troubleshooting steps are aimed at isolating and resolving the issue with PyAudio initialization. The exact solution may depend on the specific configuration and environment of your Raspberry Pi.
 
-# Seeed Studio Microphone Hat Setup:
-The Hin Tak repo seems to still be making current changes and support for the Respeaker Sound Cards (by Seeed Studio). I recommend the instructions on their [repo](https://github.com/HinTak/seeed-voicecard).
-
-As a secondary, Adafruit has instructions for the sound card they sell which seems to be the same basic card (at least physically) and their [instructions](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup) also look the same (because I think it's the same drivers which supports the idea that the sound cards are the same).
-
-[Instructions from Seeed](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT_Raspberry/) are the third resource for posterity and information but the last time their GitHub was updated was 2021 which is not encouraging.
-
-Connect the HAT to the RPi. Make sure that the HAT is connected properly in orientation and that the pins are all lined up (it's suprisingly easy to be offset by a pin or two). **Make sure that the HAT is powered** (not from the RPi, but from another external power source, like where the RPi draws power from).
-
-### Install the HAT drivers.
-```
-git clone https://github.com/HinTak/seeed-voicecard
-cd seeed-voicecard
-sudo ./install.sh
-sudo reboot now
-```
-
-Once rebooted, check to make sure the HAT shows up. This should list all available sound recording devices.
-```
-arecord -l
-```
-
-You should see something like "seeed2micvoicec" listed under the recording devices.
 
 # Notes:
