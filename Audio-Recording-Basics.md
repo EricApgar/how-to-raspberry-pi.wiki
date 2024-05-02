@@ -3,64 +3,12 @@
 # Introduction:
 Many Raspberry Pi projects require you to record and playback audio. For basic audio playback, the standard full size RPi (non-Zero model) has a 3.5 mm audio jack on the board, but for recording audio you need a HAT (Hardware Attached on Top), or a USB connected microphone. Setting up any attached device to work with your project sometimes requires more effort than simply plugging the device in which is what this section will discuss.
 
-# Check Currently Connected Devices
-Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
-
-## List all playback devices.
-```
-aplay --list-devices
-```
-
-## List all recording devices.
-```
-arecord --list-devices
-```
-
-This command will display all capture hardware devices connected to your system. The output typically looks something like this:
-```
-**** List of CAPTURE Hardware Devices ****
-card 0: ALSA [bcm2835 ALSA], device 0: bcm2835 ALSA [bcm2835 ALSA]
-  Subdevices: 7/7
-  Subdevice #0: subdevice #0
-card 1: seeed2micvoicec [seeed-2mic-voicecard], device 0: bcm2835-i2s-wm8960-hifi wm8960-hifi-0 [bcm2835-i2s-wm8960-hifi wm8960-hifi-0]
-  Subdevices: 1/1
-  Subdevice #0: subdevice #0
-card 2: Device [USB Audio Device], device 0: USB Audio [USB Audio]
-  Subdevices: 1/1
-  Subdevice #0: subdevice #0
-```
-
-![List Playback HW](./Images/AudioDevicesSetup/playback-devices.PNG)
-
-Each line under "List of CAPTURE Hardware Devices" represents a device that can be used for recording. The information includes the card number and device number.
-
-## Specify the Recording Device
-Once you've identified the correct device from the list, you can specify it in arecord using the --device option. The general format to specify the device is:
-```
---device=hw:<card>,<device>
-```
-Where <card> and <device> are the numbers corresponding to the card and device you want to use from the arecord --list-devices output.
-
-## Example:
-If you want to use the "seeed-2mic-voicecard" from the example output above, which is card 1, device 0, you would use:
-```
-arecord --device=hw:1,0
-```
-
-![Alsa Mixer](./Images/AudioDevicesSetup/alsamixer.PNG)
-
-## Additional Parameters:
-When recording, you can also specify other parameters such as the format (-f), rate (-r), and channel (-c). Here is an example of recording with these specifications:
-
-
-
 # Soundcard Hardware
 There are a fair amount of options for sound recording hardware since you can connect microphones through USB.  Decent microphones that can provide quality enough audio at the typical "room-sized" distance for a good price are surprisingly difficult to find. Below are two options for microphone RPi HAT's.
 
-**TODO:** Connecting and using USB microphones. This might just be plug and play.
-
 ### Note:
-Both the Seeed Studio and Adafruit HAT's seem to be based on the same architecture and seem to work with the same driver software. Their user guides may vary slightly, and they point to slightly different branches of the driver repo but I believe they are basically the same card under the hood with some minor cosmetic and functional differences. The installation instructions should cover the basics and be applicable to both cards.
+---
+Both the Seeed Studio and Adafruit HAT's seem to be based on the same architecture and seem to work with the same driver software. Their user guides may vary slightly, and they point to slightly different branches of the driver repo but I believe they are basically the same card under the hood with some minor cosmetic and functional differences. These installation instructions should cover the basics and be applicable to both cards.
 
 ## Seeed Studio 2-mic HAT
 Seeed Studio has several HAT's with an increasing number of microphones and capability. The cheapest and smallest is the 2-mic HAT.
@@ -77,21 +25,83 @@ Seeed Studio has several HAT's with an increasing number of microphones and capa
 * [Adafruit HAT](https://www.adafruit.com/product/4757)  
 * [Adafruit HAT Setup Guide](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup)
 
-### Setup Recording Device:
-Run alsamixer to open the menu for audio devices.
+## Setup Recording Device
+Make sure the RPi is powered OFF before connecting the HAT to the RPi. For connecting a USB microphone it probably doesn't matter as much but it's best practice with a HAT to connect before powering on.
+
+The audio HAT's will have a seperate input for power. The HAT will likely only require its own power source if you are using it to drive speakers or some other power hungry option. For recording audio, you're probably fine leaving this disconnected and letting the HAT get its power through the GPIO pins. If you are encountering issues where the RPi doesn't seem to be turning on, or is shutting off during operation, try powering the HAT independently.
+
+# Sound Recording Basics
+Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
+
+## List all Playback Devices
+```
+aplay --list-devices
+```
+
+## List all Recording Devices
+```
+arecord --list-devices
+```
+
+These commands will display all hardware devices connected to your system. The output typically looks something like this:
+```
+**** List of CAPTURE Hardware Devices ****
+card 0: ALSA [bcm2835 ALSA], device 0: bcm2835 ALSA [bcm2835 ALSA]
+  Subdevices: 7/7
+  Subdevice #0: subdevice #0
+card 1: seeed2micvoicec [seeed-2mic-voicecard], device 0: bcm2835-i2s-wm8960-hifi wm8960-hifi-0 [bcm2835-i2s-wm8960-hifi wm8960-hifi-0]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 2: Device [USB Audio Device], device 0: USB Audio [USB Audio]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+```
+
+Each line under "List of CAPTURE Hardware Devices" represents a device that can be used for recording. The information includes the card number and device number.
+
+## Specify the Recording Device
+Once you've identified the correct device from the list, you can specify it in arecord using the --device option. The general format to specify the device is:
+```
+--device=plughw:<card>,<device>
+```
+Where <card> and <device> are the numbers corresponding to the card and device you want to use from the arecord --list-devices output.
+
+## Example
+If you want to use the "seeed-2mic-voicecard" from the example output above, which is card 1, device 0, you would use:
+```
+arecord --device=plughw:1,0
+```
+
+## Additional Parameters
+When recording, you can also specify other parameters such as the duration, format, and sample rate. Here is an example of recording with these specifications:
+```
+arecord --device=plughw:1,0 --duration=5 --format=S16_LE --rate=16000 test.wav
+```
+The final argument is the path to the save file ("test.wav").
+
+[Here](https://www.geeksforgeeks.org/arecord-command-in-linux-with-examples/) is a more comprehensive list of different parameters that can be adjusted.
+
+## Sound Quality
+I played around with the format and rate parameters. The single biggest impact on sound quality was definitely the rate. The default recording rate is 8000 Hz and there is a noticeable increase in quality moving up to 16000 Hz, and again to 32000 Hz. The tradeoff is probably a slower processing time (doubling the rate should double the data) downstream for your application. For example, a real-time voice to text transcriber might take longer if it has to use a 32000 Hz sample compared to an 8000 Hz because of the extra sound bytes that need to be handled, but I haven't tested this.
+
+In principle there is a tradeoff between quality and speed that you will have to balance for your individual project needs. Typically, 16000 Hz is a safe compromise for sampling rate.
+
+## Playback
+To play recorded audio, use the "aplay" command in much the same way as "arecord" by specifying the hardware device that you want to play audio through.
+
+It is important to note that often the gain (i.e. volume level) for playback is sometimes set to 0 by default for audio devices which would result in no noise when played. To adjust the gain (and many other hardware settings) for your audio hardware, use alsamixer.
+
 ```
 alsamixer
 ```
-Select the right sound card for recording (F3) and playback (F4) by selecting device (F6) and using the arrow/enter keys.
 
-Once you have selected the right card, be sure to turn up the gain for playback, otherwise you may plug into the HAT with headphones and hear nothing when you attempt to play something.
+The navigation through the alsamixer menu should be fairly straightforward: use the F# keys to select your hardware device and arrow keys to move across options and adjust levels. Depending on your speakers and sound hardware, finding the right volume level may involve some trial and error or investigation.
 
-```
-aplay -D plughw:1,0 your-audio-file.wav
-```
+![Alsa Mixer](./Images/AudioDevicesSetup/alsamixer.PNG)
 
-### TODO: Add instructions for recording and then playing a test .wav file.
-This would be using arecord.
+
+
+
 
 ### Enabling Recording Device Hardware:
 The following information generated from Chat GPT4.
