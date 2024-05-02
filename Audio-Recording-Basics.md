@@ -6,7 +6,6 @@ Many Raspberry Pi projects require you to record and playback audio. For basic a
 # Soundcard Hardware
 There are a fair amount of options for sound recording hardware since you can connect microphones through USB.  Decent microphones that can provide quality enough audio at the typical "room-sized" distance for a good price are surprisingly difficult to find. Below are two options for microphone RPi HAT's.
 
-### Note:
 Both the Seeed Studio and Adafruit HAT's seem to be based on the same architecture and seem to work with the same driver software. Their user guides may vary slightly, and they point to slightly different branches of the driver repo but I believe they are basically the same card under the hood with some minor cosmetic and functional differences. These installation instructions should cover the basics and be applicable to both cards.
 
 ## Seeed Studio 2-mic HAT
