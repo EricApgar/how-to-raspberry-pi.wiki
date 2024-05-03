@@ -23,21 +23,34 @@ Seeed Studio has several HAT's with an increasing number of microphones and capa
 * [Adafruit HAT](https://www.adafruit.com/product/4757)  
 * [Adafruit HAT Setup Guide](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup)
 
+## USB Microphone
+
+### Links:
+* TODO: No options tested at this point.
+
 # Setup Recording Device
-Make sure the RPi is powered OFF before connecting the HAT to the RPi. For connecting a USB microphone it probably doesn't matter as much but it's best practice with a HAT to connect before powering on.
+Make sure the RPi is powered OFF before connecting the HAT to the RPi. For connecting a USB microphone it probably doesn't matter but it's best practice with a HAT to connect before powering on.
 
 The audio HAT's will have a seperate input for power. The HAT will likely only require its own power source if you are using it to drive speakers or some other power hungry option. For recording audio, you're probably fine leaving this disconnected and letting the HAT get its power through the GPIO pins. If you are encountering issues where the RPi doesn't seem to be turning on, or is shutting off during operation, try powering the HAT independently.
 
+Connect your microphone device and power on the RPi.
+
+If you're using a USB Microphone, skip to the "Audio Recording Basics" section.
+
 ## Install the HAT Drivers
-The Hin Tak repo seems to still be making current changes and support for the Respeaker Sound Cards (by Seeed Studio). I recommend the instructions on their [repo](https://github.com/HinTak/seeed-voicecard).
+There are a couple of slightly different driver sets for running the HAT's. For background knowledge, these differences are explained below but if you just want to get things working then jump to [Install the HAT drivers](#Install-the-HAT-drivers).
 
-As a secondary, Adafruit has instructions for the sound card they sell which seems to be the same basic card (at least physically) and their [instructions](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup) also look the same (because I think it's the same drivers which supports the idea that the sound cards are the same).
+### Background
+Seeed Studio and Adafruit both make a HAT that seems to be nearly identical and based on the same architecture. Seeed Studio has a driver repository on GitHub, but it seems like it hasn't been updated in a while. That's not necessarily bad since it could mean that either everything is working and in a stable point, or it could mean that they've stopped developing the project.
 
-[Instructions from Seeed](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT_Raspberry/) are the third resource for posterity and information but the last time their GitHub was updated was 2021 which is not encouraging.
+The driver repository Adafruit points to in their user guide is a fork of the Seeed Studio driver repo. This fork appears to be maintained by an individual user but has more recent updates. Their [repo](https://github.com/HinTak/seeed-voicecard) is the one I recommend installing for both HAT's since it's what Adafruit points to and has more recent maintenance.
 
-Connect the HAT to the RPi. Make sure that the HAT is connected properly in orientation and that the pins are all lined up (it's suprisingly easy to be offset by a pin or two). **Make sure that the HAT is powered** (not from the RPi, but from another external power source, like where the RPi draws power from).
+For reference, here are the HAT instructions for Adafruit and Seeed Studio:
+* [Adafruit HAT Instructions](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup)
+* [Seeed Studio HAT Instructions](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT_Raspberry/)
 
-### Install the HAT drivers.
+### <a name="Install-the-HAT-drivers"></a>Install the HAT drivers
+Open a command window in the Home location (```cd ~```).
 ```
 git clone https://github.com/HinTak/seeed-voicecard
 cd seeed-voicecard
@@ -53,7 +66,7 @@ arecord -l
 You should see something like "seeed2micvoicec" listed under the recording devices.
 
 
-# Sound Recording Basics
+# Audio Recording Basics
 Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
 
 ## List all Playback Devices
