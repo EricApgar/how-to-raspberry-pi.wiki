@@ -1,5 +1,3 @@
-## THIS PAGE IS WORK IN PROGRESS
-
 # Introduction:
 Many Raspberry Pi projects require you to record and playback audio. For basic audio playback, the standard full size RPi (non-Zero model) has a 3.5 mm audio jack on the board, but for recording audio you need a HAT (Hardware Attached on Top), or a USB connected microphone. Setting up any attached device to work with your project sometimes requires more effort than simply plugging the device in which is what this section will discuss.
 
@@ -35,7 +33,7 @@ The audio HAT's will have a seperate input for power. The HAT will likely only r
 
 Connect your microphone device and power on the RPi.
 
-If you're using a USB Microphone, skip to the "Audio Recording Basics" section.
+If you're using a USB Microphone, skip to the [Audio Recording Basics](#Audio-Recording-Basics).
 
 ## Install the HAT Drivers
 There are a couple of slightly different driver sets for running the HAT's. For background knowledge, these differences are explained below but if you just want to get things working then jump to [Install the HAT drivers](#Install-the-HAT-drivers).
@@ -66,7 +64,7 @@ arecord -l
 You should see something like "seeed2micvoicec" listed under the recording devices.
 
 
-# Audio Recording Basics
+# <a name="Audio-Recording-Basics"></a>Audio Recording Basics
 Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
 
 ## List all Playback Devices
@@ -135,9 +133,11 @@ The navigation through the alsamixer menu should be fairly straightforward: use 
 
 ![Alsa Mixer](./Images/AudioDevicesSetup/alsamixer.PNG)
 
+# Supplemental Notes:
 
+All the following are notes on setting the a specific audio device as the default for the RPi. I had issues with these instructions and I'm not sure they're actually needed but they're here for posterity.
 
-
+TODO: Clean these up or remove.
 
 ### Enabling Recording Device Hardware:
 The following information generated from Chat GPT4.
@@ -277,163 +277,3 @@ By editing `asound.conf`, you ensure that the Seeed Studio 2-Mic HAT is set as t
      ```
    - Replace `<username>` with your actual username.
    - Log out and log back in for the changes to take effect.
-
-### Configuring PyAudio in Python Script
-
-PyAudio is a Python library that interfaces with PortAudio for audio I/O. To use it for specifying input and output devices, you'll first need to make sure PyAudio is installed:
-
-```bash
-pip install pyaudio
-```
-
-#### Using PyAudio to Specify Devices
-
-1. **List Available Devices:**
-   - Use PyAudio to list all available audio devices. This will help you identify the device indices for your Seeed Studio 2-Mic HAT.
-
-   ```python
-   import pyaudio
-
-   p = pyaudio.PyAudio()
-   for i in range(p.get_device_count()):
-       print(p.get_device_info_by_index(i))
-   p.terminate()
-   ```
-
-2. **Identify the Device Indices:**
-   - Run the above script to list all devices. Look for your Seeed Studio 2-Mic HAT in the output and note its input and output indices.
-
-3. **Specify Devices in Your Script:**
-   - When setting up the stream in PyAudio, specify the input and output device indices. For example:
-
-   ```python
-   import pyaudio
-
-   # Set these variables to the correct device indices
-   input_device_index = 2  # Replace with your input device index
-   output_device_index = 3  # Replace with your output device index
-
-   p = pyaudio.PyAudio()
-
-   # For Recording
-   stream = p.open(format=pyaudio.paInt16,
-                   channels=1,
-                   rate=44100,
-                   input=True,
-                   input_device_index=input_device_index,
-                   frames_per_buffer=1024)
-
-   # For Playback
-   stream = p.open(format=pyaudio.paInt16,
-                   channels=1,
-                   rate=44100,
-                   output=True,
-                   output_device_index=output_device_index,
-                   frames_per_buffer=1024)
-   ```
-
-   - In this example, replace `input_device_index` and `output_device_index` with the actual indices of your Seeed Studio 2-Mic HAT.
-
-4. **Record and Play Audio:**
-   - Use the `stream` object to read data for recording and write data for playback.
-   - Here's an example of how you might record a short clip and then play it back:
-
-   ```python
-   # Record
-   frames = []
-   for _ in range(0, int(44100 / 1024 * 2)):  # Record for 2 seconds
-       data = stream.read(1024)
-       frames.append(data)
-
-   # Stop Recording
-   stream.stop_stream()
-   stream.close()
-   p.terminate()
-
-   # Playback
-   p = pyaudio.PyAudio()
-   stream = p.open(format=pyaudio.paInt16,
-                   channels=1,
-                   rate=44100,
-                   output=True,
-                   output_device_index=output_device_index)
-
-   for frame in frames:
-       stream.write(frame)
-
-   # Stop Playback
-   stream.stop_stream()
-   stream.close()
-   p.terminate()
-   ```
-
-By following these steps, you should be able to verify the necessary permissions and correctly configure your Python script to use the specified ALSA devices with PyAudio for both input and output.
-
----
-
-Currently getting some issues with PyAudio. Specifically getting a bunch of non-breaking errors/warnings about "ALSA lib ... capture slave is not defined" and other ALSA warnings and some "jack server ..." warnings.
-
-These all start on the command:
-```
-import pyaudio
-
-p = pyaudio.PyAudio()
-```
-
-**Chat GPT:** If the errors occur specifically when you execute `p = pyaudio.PyAudio()`, it indicates that the issue is likely related to the initialization of the PyAudio system and its interaction with the underlying audio drivers or configurations. This step in PyAudio attempts to interface with the ALSA backend (or whichever audio backend is configured on your system), so any misconfigurations or compatibility issues at this level can lead to errors.
-
-Here are some steps to troubleshoot and potentially resolve this issue:
-
-### 1. Verify PyAudio and PortAudio Installation:
-
-- Ensure that PyAudio and its underlying library, PortAudio, are correctly installed. PyAudio is a Python binding for PortAudio, so any issues with PortAudio could manifest as errors in PyAudio.
-- You might want to reinstall or update them:
-  ```bash
-  pip uninstall pyaudio
-  sudo apt-get install portaudio19-dev
-  pip install pyaudio
-  ```
-
-### 2. Check ALSA Configuration:
-
-- As previously discussed, verify that your ALSA configuration (`asound.conf` or `.asoundrc`) is correctly set up, especially if your script is the first thing that interacts with the audio system after booting.
-- Test your audio setup with ALSA tools (`arecord`, `aplay`) to ensure that the configuration is working outside of PyAudio.
-
-### 3. Test with Different Audio Devices:
-
-- Sometimes, specifying a different audio device in the ALSA configuration can help identify if the issue is with a specific device or the overall setup.
-- If possible, try testing with a simple USB microphone or speakers to see if PyAudio initializes correctly with a different audio setup.
-
-### 4. Explore PyAudio Initialization Options:
-
-- PyAudio can sometimes be finicky with device initialization. You might try initializing it without immediately opening a stream:
-  ```python
-  import pyaudio
-  p = pyaudio.PyAudio()
-  p.terminate()  # Close it immediately to test initialization
-  ```
-
-### 5. Check for Conflicts with Other Audio Servers:
-
-- Ensure that there are no conflicts with other audio servers like PulseAudio or JACK. If you have multiple audio servers running, they might interfere with PyAudio's ability to access the ALSA backend.
-
-### 6. Look for System Logs:
-
-- Check system logs for any additional information about the errors. The output from `dmesg` or the contents of `/var/log/syslog` might provide more clues.
-
-### 7. Python Environment:
-
-- Consider the Python environment you're using. Are you in a virtual environment, or is it the system-wide Python installation? Sometimes, library paths and dependencies can behave differently in different environments.
-
-### 8. Seek Specific Support:
-
-- If these steps don't resolve the issue, consider seeking support from the PyAudio community or the specific forums for the Seeed Studio 2-Mic HAT. They might have encountered similar issues and could have specific advice.
-
-### 9. Alternative Libraries:
-
-- If PyAudio continues to be problematic, you might explore alternative Python libraries for audio input and output that are compatible with your hardware, like `sounddevice` or `python-soundfile`.
-
-These troubleshooting steps are aimed at isolating and resolving the issue with PyAudio initialization. The exact solution may depend on the specific configuration and environment of your Raspberry Pi.
-
-
-# Notes:
