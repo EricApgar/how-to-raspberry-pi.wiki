@@ -30,6 +30,7 @@ edge-impulse-linux --disable-camera
 On Edge Impulse, you can select the device and start recording samples through your connected device.
 
 ## Deploy
+https://docs.edgeimpulse.com/docs/run-inference/linux-eim-executable
 ```
 edge-impulse-linux-runner
 ```
