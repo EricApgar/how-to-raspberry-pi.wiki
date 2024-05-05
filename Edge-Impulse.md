@@ -1,3 +1,5 @@
+## THIS PAGE IS A WORK IN PROGRESS
+
 # Introduction
 
 You need to make an Edge Impulse account (free and easy). The principle is that you connect your device to Edge Impulse, sample the necessary data (audio, visual, etc.) on the connected device and then easily pipe it to your account, train a model on Edge Impulse, and then can deploy the model back to your device. Deploying the model will download the trained model and let you use it offline and disconnected from the internet. I don't know if you can train a model by uploading data instead of connecting a device and recording it on the spot. I haven't looked into it but it feels like you should be able to.
