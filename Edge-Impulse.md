@@ -30,7 +30,12 @@ edge-impulse-linux --disable-camera
 On Edge Impulse, you can select the device and start recording samples through your connected device.
 
 ## Deploy
+Run a trained model directly on your device. This will start the model immediately and start inference.
 https://docs.edgeimpulse.com/docs/run-inference/linux-eim-executable
 ```
 edge-impulse-linux-runner
 ```
+
+## Install the 
+[Install Edge Impulse SDK](https://docs.edgeimpulse.com/docs/tools/edge-impulse-for-linux/linux-python-sdk)
+
