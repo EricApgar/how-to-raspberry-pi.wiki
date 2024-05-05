@@ -36,6 +36,7 @@ https://docs.edgeimpulse.com/docs/run-inference/linux-eim-executable
 edge-impulse-linux-runner
 ```
 
-## Install the 
+## Install the Edge Impulse SDK
+This will let you use the model as part of a larger python project.
 [Install Edge Impulse SDK](https://docs.edgeimpulse.com/docs/tools/edge-impulse-for-linux/linux-python-sdk)
 
