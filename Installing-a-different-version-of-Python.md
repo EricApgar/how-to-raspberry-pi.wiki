@@ -85,7 +85,7 @@ Example:
 pyenv install 3.10.13
 ```
 
-### Note: The Raspberry Pi Zero 2 W has issues installing certain later versions of Python, possibly due to the amount of memory required for installation. The latest version I was able to install was 3.9.6 - more recent versions caused the system to lock up and required a hard restart. It might be possible to create a "swap" file to handle the memory issues. Not all versions of python have been extensively tested for this compatibility issue.
+#### Note: The Raspberry Pi Zero 2 W has issues installing certain later versions of Python, possibly due to the amount of memory required for installation. The latest version I was able to install was 3.9.6 - more recent versions caused the system to lock up and required a hard restart. It might be possible to create a "swap" file to handle the memory issues. Not all versions of python have been extensively tested for this compatibility issue.
 
 ## See all installed versions of Python:
 ```
