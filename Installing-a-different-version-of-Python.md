@@ -85,9 +85,11 @@ Example:
 pyenv install 3.10.13
 ```
 
-#### Note: The Raspberry Pi Zero 2 W has issues installing certain later versions of Python, possibly due to the amount of memory required for installation. The latest version I was able to install was 3.9.6 - more recent versions caused the system to lock up and required a hard restart. It might be possible to create a "swap" file to handle the memory issues. Not all versions of python have been extensively tested for this compatibility issue. It's also possible this is due to a bad memory card.
+### Note: RPi Zero 2 W vs. Python Version
+The Raspberry Pi Zero 2 W has issues installing certain later versions of Python, possibly due to the amount of memory required for installation. The latest version I was able to install was 3.9.6 - more recent versions caused the system to lock up and required a hard restart. It might be possible to create a "swap" file to handle the memory issues. Not all versions of python have been extensively tested for this compatibility issue. It's also possible this is due to a bad memory card.
 
-#### Note: I recommend installing "libopenblas" (```sudo apt install libopenblas-dev```). The python numpy package seems to have issues without this library (something about it natively expecting it to be there) and since numpy is used for almost every python tool you'll write, it's good practice to install the library.
+### Note: Numpy and libopenblas library
+I recommend installing "libopenblas" (```sudo apt install libopenblas-dev```). The python numpy package seems to have issues without this library (something about it natively expecting it to be there) and since numpy is used for almost every python tool you'll write, it's good practice to install the library.
 
 ## See all installed versions of Python:
 ```
