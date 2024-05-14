@@ -1,4 +1,4 @@
-# Welcome to the HowToRaspberryPi wiki!
+# Welcome to the raspberry-pi-how-to wiki!
 
 ## See the pages to the right for all the topics.
 
