@@ -51,6 +51,7 @@ It will likely prompt for a location to store the key and a password for the key
 If you are trying to enable ssh cloning via GitHub, open up the created "id_rsa.pub" file and copy paste the generated key contents into a newly created ssh key on GitHub.
 
 ### Create a python virtual environment:
+#### NOTE: Virtual Environments should be managed using "pyenv" (because it's better than venv). See wiki section on this. TODO: Clean this section out.
 
 The generic format for creating a new environment using "venv" (venv is an environment creator package included in the standard library).
 ```
