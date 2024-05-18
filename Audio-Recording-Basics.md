@@ -26,7 +26,7 @@ Seeed Studio has several HAT's with an increasing number of microphones and capa
 ### Links:
 * TODO: No options tested at this point.
 
-# Setup Recording Device
+# Set up Recording Device
 Make sure the RPi is powered OFF before connecting the HAT to the RPi. For connecting a USB microphone it probably doesn't matter but it's best practice with a HAT to connect before powering on.
 
 The audio HAT's will have a seperate input for power. The HAT will likely only require its own power source if you are using it to drive speakers or some other power hungry option. For recording audio, you're probably fine leaving this disconnected and letting the HAT get its power through the GPIO pins. If you are encountering issues where the RPi doesn't seem to be turning on, or is shutting off during operation, try powering the HAT independently.
