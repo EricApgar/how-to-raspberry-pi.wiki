@@ -10,8 +10,7 @@ sudo apt update
 sudo apt upgrade
 ```
 
-The "update" command updates the system's list of all the most current packages.
-The "upgrade" command actually installs the most current packages based on the updated list.
+The "update" command updates the system's list of all the most current packages. The "upgrade" command actually installs the most current packages based on the updated list.
 
 ### Get OS Version:
 Display to the screen the OS information (i.e. "Linux 12/bookworm") and other OS related information.
