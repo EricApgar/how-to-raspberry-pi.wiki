@@ -11,3 +11,5 @@
 [Install and Manage Python](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Install-and-Manage-Python)
 
 [Linux Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Linux-Basics)
+
+[Audio Recording Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Audio-Recording-Basics)
