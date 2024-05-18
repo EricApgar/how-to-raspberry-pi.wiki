@@ -1,1 +1,0 @@
-How to install a fresh copy of an OS to a micro SD card to use on the RPi (**R**aspberry **Pi**).
