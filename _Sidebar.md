@@ -4,6 +4,8 @@
 
 [Connecting to the RPi](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Connecting-to-the-RPi)
 
+[Software Setup](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Software-Setup)
+
 # Miscellaneous
 
 [Install and Manage Python](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Install-and-Manage-Python)
