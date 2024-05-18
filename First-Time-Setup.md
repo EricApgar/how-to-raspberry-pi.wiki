@@ -5,7 +5,7 @@ To do this, you will need to install a compatible operating system onto a micro 
 
 # Step 1: Buy a Micro SD Card
 
-## Background:
+## Background
 The RPi uses a micro SD card as its memory. You can't operate a pi without it.
 
 Not all micro SD cards are compatible with the RPi. I recommend [this one](https://www.amazon.com/gp/product/B073K14CVB/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1).
@@ -14,14 +14,14 @@ Not all micro SD cards are compatible with the RPi. I recommend [this one](https
 You will also need a "micro sd card USB adapter". This will allow you to connect the micro SD card to your computer via USB port and then install an OS onto the card. Just search "micro sd card USB adapter" on Amazon.
 
 
-### Description
+### Description:
 
 | Buy Item | Description |
 |-|-|
 | Micro SD Card | SanDisk 16 GB Ultra MicroSDHC UHS-I Memory Card, C10, U1, Full HD, A1, Micro SD Card |
 | Micro SD Card USB adapter | Search on Amazon for generic type. |
 
-## **Details:**
+## Details
 
 ### Memory Size:
 I recommend using a card with at least **16 GB** of memory. 
@@ -40,10 +40,10 @@ To actually use your RPi, you will need to load an OS onto the micro SD card, an
 
 ## Download and Install "Raspberry Pi Imager"
 
-### Windows
+### Windows:
 Download [here](https://www.raspberrypi.com/software/).
 
-### Linux
+### Linux:
 ```
 sudo apt install rpi-imager
 ```
@@ -57,10 +57,10 @@ sudo dpkg -i [Downloaded .deb file]
 sudo apt-get install -f  # To fix any dependency issues
 ```
 
-## Connect the micro SD card to Computer:
+## Connect the micro SD card to Computer
 Connect the micro SD card to your computer using a micro SD card to USB adapter.
 
-## Use Raspberry Pi Imager to Install the OS:
+## Use Raspberry Pi Imager to Install the OS
 Run the Raspberry Pi Imager.
 
 ### General Settings:
@@ -92,7 +92,7 @@ Some of these settings (**bolded**) are needed for connecting to the RPi in "hea
 
 ![ImagerOsCustomization](./Images/FirstTimeSetup/ImagerOsCustomization.PNG)
 
-## Finish the Installer:
+## Finish the Installer
 Start the flashing after adjusting all the settings as needed. It can take around 10 minutes to finish.
 
 At the end, I sometimes have gotten pop-ups saying that my computer wants to "format the drive" or something similar. I ignore those and close them out.
