@@ -14,7 +14,7 @@ Not all micro SD cards are compatible with the RPi. I recommend [this one](https
 You will also need a "micro sd card USB adapter". This will allow you to connect the micro SD card to your computer via USB port and then install an OS onto the card. Just search "micro sd card USB adapter" on Amazon.
 
 
-### Description:
+### Description
 
 | Buy Item | Description |
 |-|-|
