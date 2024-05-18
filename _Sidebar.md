@@ -1,6 +1,8 @@
 # Quick Start
 
-[]()
+[Hardware Setup](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Hardware-Setup)
+
+[Connecting to the RPi](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Connecting-to-the-RPi)
 
 # Miscellaneous
 
