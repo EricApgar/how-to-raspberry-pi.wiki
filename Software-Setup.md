@@ -1,13 +1,18 @@
 # Introduction
 The first time that you connect to the RPi, there are some recommended setup steps that will help you use the RPi to its full potential.
 
-# Update the System
+## Update the System
 
 Update the package list, and apply (upgrade) all the currently installed packages.
 ```
 sudo apt update
 sudo apt upgrade
 ```
+
+## Install Python
+The RPi should come with a version of Python installed by default, but it's likely you will need a different version or multiple other versions for your project.
+
+Install pyenv to manage multiple versions of python [here](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Install-and-Manage-Python).
 
 ## Set up SSH Key
 If you plan to use GitHub for managing repositories, I recommend setting up an SSH key that can connect your RPi to your GitHub account.
