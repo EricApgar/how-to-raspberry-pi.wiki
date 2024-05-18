@@ -1,17 +1,17 @@
-# Introduction:
+# Introduction
 Your memory card and Raspberry Pi (RPi) are good to go and you're ready to power on the RPi and get started. By the end of this page, you should be able to log in have access to the RPi main menu.
 
 ### Side Note:
 Adafruit has a really nice guide with some overall RPi health information [here](https://learn.adafruit.com/raspberry-pi-care-and-troubleshooting/do-this-first). It has details on troubleshooting the RPi when it's not booting correctly, first time connection (which has overlap with this guide) etc.
 
-# Power Supply:
+# Power Supply
 Don't skimp on the power supply. The RPi connects to power via either a micro-usb or a USB C power cable (depending on model). The RPi requires a suprising amount of current when running at full blast. If you're using a generic power supply (like a phone charger), it's possible that the current supply isn't high enough. If it's too low, the RPi will notice and will either not turn on, will appear to turn on but not really connect to anything, may turn on and give a power warning in the boot up screen, or may do something else faulty.
 
 Most power adapters have the Amp rating on the adapter in tiny text. 2.5 Amps is okay for most older Pi's (RPi Zero and some older models) but 3 Amps is suggested for the RPi 4, and 5 Amps is suggested for the RPi 5. It may be difficult to find a generic 5 Amp power supply because sometimes they are less common, and also sometimes labeled by Watts instead of Amps. A 27 Watt power supply should be around 5 Amps for a RPi. The other option is to buy an official RPi Model 5 power supply.
 
 See the [Raspberry Pi Homepage Hardware](https://www.raspberrypi.com/products/) for the specific power requirements for each.
 
-# Connect to the RPi:
+# Connect to the RPi
 Now that the RPi is powered with an OS installed, connect to it.
 
 There are 2 main options to connect.
@@ -33,7 +33,7 @@ If you connect via peripherals, simply plug in all your items, connect the RPi t
 
 Continue Reading for Headless Mode instructions.
 
-## Determine the IP Address:
+## Determine the IP Address
 If you've set the RPi to automatically connect to your WiFi (from changing the settings when flashing the OS via Raspberry Pi Imager - discussed in "First Time Setup") then you will be able to detect the Raspberry Pi connected to your network.
 
 Use an IP scanner (looks for all objects connected to your current network) to list all the connected devices. [Advanced IP Scanner](https://www.advanced-ip-scanner.com/) is a good option to install.
@@ -48,7 +48,7 @@ When flashing the OS, you also had the option to set the name of the RPi. Look f
 
 Now that the IP Address is known, connect to the RPi via SSH.
 
-## Connect via SSH:
+## Connect via SSH
 The SSH connection is a basic command line connection to the RPi. The Remote Desktop connection (which allows the typical desktop interface seen on most computers) is disabled by default. We connect via SSH first (which we can enable when flashing the OS) to then enable the VNC connection which will *then* allow us to connect to a Remote Desktop session.
 
 **PuTTY** is a basic SSH tool.
@@ -71,12 +71,12 @@ Once you log in, you should see a terminal with a prompt like this:
 pi@raspberrypi:~ $ 
 ```
 
-## Connect via SSH in Microsoft Visual Studio Code:
+## Connect via SSH in Microsoft Visual Studio Code
 As a side note, on newer models of the RPi (possibly >= Model 4) VS Code can connect via SSH. For someone doing development work, this is really nice as it gives a much smoother connection (no Desktop Interface rendering required) as well as access to a great IDE for writing software.
 
 If you already have VNC enabled or you don't care about the desktop interface, this is a great option. I typically connect once through PuTTY SSH to enable VNC, and then from there on connect through VS Code SSH when I need to actually write software on the RPi.
 
-## Connect via VNC:
+## Connect via VNC
 Once you have connected to the RPi terminal via PuTTY, it's time to turn on VNC.
 
 VNC (Virtual Network Computing) is a graphical desktop sharing system. It allows you to operate the RPi (a separate and disctinct computer) through a window on a different computer. You start up a VNC viewer and you have a portal to working on your RPi like you normally work on your main computer.
