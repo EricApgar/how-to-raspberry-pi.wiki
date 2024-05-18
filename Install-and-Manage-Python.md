@@ -99,6 +99,11 @@ I recommend installing "libopenblas" (```sudo apt install libopenblas-dev```) ri
 pyenv versions
 ```
 
+## Uninstall Python version
+```
+pyenv uninstall <python-version>
+```
+
 ## Create Virtual Environment
 ```
 pyenv virtualenv <python-version> <env-name>
