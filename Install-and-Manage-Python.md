@@ -9,14 +9,6 @@ On Linux, "pyenv" seems to be the preferred method of installing python. It prov
 
 [Great intro to pyenv](https://realpython.com/intro-to-pyenv/).
 
-## Links
-https://github.com/pyenv/pyenv?tab=readme-ov-file#unixmacos  
-https://www.samwestby.com/tutorials/rpi-pyenv  
-https://realpython.com/intro-to-pyenv/  
-https://ggkbase-help.berkeley.edu/how-to/install-pyenv/  
-https://github.com/pyenv/pyenv?tab=readme-ov-file#unixmacos  
-
-
 ## Install dependencies:
 These are the packages that you need to build python from source (which are what pyenv will use).
 
@@ -213,3 +205,10 @@ $ rm -fr ~/.pyenv
 ```
 
 Remove lines from .bashrc (sudo nano ~/.bashrc) that were added previously.
+
+# Links
+https://github.com/pyenv/pyenv?tab=readme-ov-file#unixmacos  
+https://www.samwestby.com/tutorials/rpi-pyenv  
+https://realpython.com/intro-to-pyenv/  
+https://ggkbase-help.berkeley.edu/how-to/install-pyenv/  
+https://github.com/pyenv/pyenv?tab=readme-ov-file#unixmacos  
