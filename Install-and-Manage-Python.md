@@ -137,8 +137,14 @@ pyenv virtualenvs
 pyenv virtualenv-delete <env-name>
 ```
 
-# Note: numpy and libopenblas library
-I recommend installing "libopenblas" (```sudo apt install libopenblas-dev```) right off the bat. The python numpy package seems to have issues without this library (something about it natively expecting it to be there) and since numpy is used for almost every python tool you'll write, it's good practice to install the library.
+# Notes
+
+## numpy and libopenblas library
+Depending on the RPi model, it may not come with the "libopenblas-dev" package installed. The python numpy package seems to have issues without this library (something about it natively expecting it to be there) and since numpy is used for almost every python tool you'll write, it's good practice to install the library.
+
+If you're using python numpy and hit a weird error related to this, then just install "libopenblas" (```sudo apt install libopenblas-dev```).
+
+I believe the RPi Zero 2 W is the only model that won't have this package by default.
 
 # Links
 https://github.com/pyenv/pyenv?tab=readme-ov-file#unixmacos  
