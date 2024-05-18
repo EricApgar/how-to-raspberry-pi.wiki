@@ -2,7 +2,7 @@
 
 ## See the pages to the right for all the topics.
 
-The page on [First Time Setup](https://github.com/EricApgar/HowToRaspberryPi/wiki/First-Time-Setup) is a good place to start. It will link to other pages and topics as needed.
+The pages in the Quick Start section are a good place to start. It will link to other pages and topics as needed.
 
 This guide is my own database of knowledge for setting up and using a Raspberry Pi from scratch.
 
