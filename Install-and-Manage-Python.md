@@ -91,9 +91,6 @@ It might be possible to create a "swap" file to handle the memory issues. Not al
 | Raspberry Pi Zero 2 W | <= Python 3.9.6 |
 | Raspberry Pi 4B (1 GB) | <= Python 3.11.0 |
 
-### Note: Numpy and libopenblas library
-I recommend installing "libopenblas" (```sudo apt install libopenblas-dev```) right off the bat. The python numpy package seems to have issues without this library (something about it natively expecting it to be there) and since numpy is used for almost every python tool you'll write, it's good practice to install the library.
-
 ## See all installed versions of Python
 ```
 pyenv versions
@@ -140,13 +137,8 @@ pyenv virtualenvs
 pyenv virtualenv-delete <env-name>
 ```
 
-
-## To uninstall (in case you followed along and changed your mind)
-```
-$ rm -fr ~/.pyenv
-```
-
-Remove lines from .bashrc (sudo nano ~/.bashrc) that were added previously.
+# Note: numpy and libopenblas library
+I recommend installing "libopenblas" (```sudo apt install libopenblas-dev```) right off the bat. The python numpy package seems to have issues without this library (something about it natively expecting it to be there) and since numpy is used for almost every python tool you'll write, it's good practice to install the library.
 
 # Links
 https://github.com/pyenv/pyenv?tab=readme-ov-file#unixmacos  
