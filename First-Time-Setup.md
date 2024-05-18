@@ -38,10 +38,12 @@ I recommend using a card with at least **8 GB** of memory.
 # Step 2: Install the Operating System
 To actually use your RPi, you will need to load an OS onto the micro SD card, and then connect that card to the RPi. This memory card will contain the Operating System and also serve as the Hard Drive and RAM for your mini-computer.
 
-## Download and Install "Raspberry Pi Imager": 
+## Download and Install "Raspberry Pi Imager"
+
+### Windows
 Download [here](https://www.raspberrypi.com/software/). This is the RPi Foundation's software to flash an OS onto a memory card. It gives you several OS options and an easy process to install everything.
 
-On Linux, you can also just run the following to install it:
+### Linux
 ```
 sudo apt install rpi-imager
 ```
