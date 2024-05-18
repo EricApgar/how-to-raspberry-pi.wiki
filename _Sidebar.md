@@ -13,3 +13,5 @@
 [Linux Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Linux-Basics)
 
 [Audio Recording Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Audio-Recording-Basics)
+
+[Camera Basics](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Camera-Basics)
