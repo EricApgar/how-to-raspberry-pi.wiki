@@ -2,11 +2,7 @@ Creating a virtual environment allows you to cleanly manage different python lib
 
 Specify the python version you need, and where the virtual environment is going to be created.
 
-My traditional workflow is:
-1. Create a repo in GitHub.
-0. Clone the repo to where I want it.
-0. Create a virtual environment inside the repo.
-0. Update the "requirements.txt" as I install needed packages.
+
 
 ```
 $ <full path to python.exe> -m venv <full path to environment folder>
@@ -56,6 +52,12 @@ Deactivate the environment to activate a different environment, or just deactiva
 ```
 $ deactivate
 ```
+
+My traditional workflow is:
+1. Create a repo in GitHub.
+0. Clone the repo to where I want it.
+0. Create a virtual environment inside the repo.
+0. Update the "requirements.txt" as I install needed packages.
 
 ## Create and Maintain "requirements.txt"
 The requirements.txt tracks all the libraries that are currently active for the virtual environment. If someone else clones the repo, this allows them to create a virtual environment based on the requirements.txt file. Make sure it is up to date.
