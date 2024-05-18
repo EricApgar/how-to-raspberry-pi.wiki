@@ -98,3 +98,8 @@ Start the flashing after adjusting all the settings as needed. It can take aroun
 At the end, I sometimes have gotten pop-ups saying that my computer wants to "format the drive" or something similar. I ignore those and close them out.
 
 Your micro SD card is now ready. Insert it into the RPi and power it on.
+
+# Issues
+For reasons I'm still not sure of, I have sometimes had issues with flashing the SD card and getting it to connect to my wifi network on startup (headless mode). I don't know why this happens. I tried both a slightly older RPi Imager on Linux (1.7.2) and the most recent on Windows (1.8.5), and in both cases the flashed card started the RPi fine (and I could check this by connecting directly via peripherals) but didn't connect to wifi. 
+
+I just kept repeating the process and eventually it worked. I may have changed one of those optional settings that shouldn't have made a difference, but maybe it did? This bears further investigation.
