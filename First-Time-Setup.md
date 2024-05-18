@@ -11,7 +11,7 @@ The RPi uses a micro SD card as its memory. You can't operate a pi without it.
 Not all micro SD cards are compatible with the RPi. I recommend [this one](https://www.amazon.com/gp/product/B073K14CVB/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1).
 
 
-You will also need a "micro sdcard USB adapter". This will allow you to connect the micro SD card to your computer via USB port and then install an OS onto the card. Just search "micro sdcard USB adapter" on Amazon.
+You will also need a "micro sd card USB adapter". This will allow you to connect the micro SD card to your computer via USB port and then install an OS onto the card. Just search "micro sd card USB adapter" on Amazon.
 
 
 ### Description:
@@ -24,8 +24,8 @@ You will also need a "micro sdcard USB adapter". This will allow you to connect 
 ## **Details:**
 
 ### Memory Size:
-I recommend using a card with at least **8 GB** of memory. 
-* Micro SD cards are getting so cheap that finding a <8 GB might actually be difficult.
+I recommend using a card with at least **16 GB** of memory. 
+* Micro SD cards are getting so cheap that finding a <16 GB might actually be difficult.
 * Raspberry Pi OS will take up about 2 GB, so depending on the amount of content you add for your projects having some extra space is never a bad idea.
 * Anything >64 GB is likely excessive and there are more restrictions on compatible cards as the size increases past 64 GB.
 * 16 GB is a good tradeoff in terms of capacity vs. price, but ultimately buy what you need.
