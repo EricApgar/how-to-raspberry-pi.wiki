@@ -146,6 +146,33 @@ If you're using python numpy and hit a weird error related to this, then just in
 
 I believe the RPi Zero 2 W is the only model that won't have this package by default.
 
+## Python Virtual Environments
+
+My traditional workflow is:
+1. Create a repo in GitHub.
+0. Clone the repo to where I want it.
+0. Create a virtual environment inside the repo.
+    * Using pyenv will take care of this step.
+0. Update the "requirements.txt" as I install needed packages.
+
+Create and Maintain "requirements.txt"
+The requirements.txt tracks all the libraries that are currently active for the virtual environment. If someone else clones the repo, this allows them to create a virtual environment based on the requirements.txt file. Make sure it is up to date. Note that the python version is not tracked in requirements.txt because it's not installed via pip. I always make it explicitly clear in my repos in the installation section which version of python is required to use this project.
+
+Add all libraries installed in the current activated virtual environment to a requirements.txt file.
+```
+$ pip freeze > requirements.txt
+```
+
+If you have just cloned a repo and need to create a virtual environment from an existing requirements.txt:
+```
+$ pip install -r requirements.txt
+```
+
+List all the current installed libraries:
+```
+$ pip list
+```
+
 # Links
 https://github.com/pyenv/pyenv?tab=readme-ov-file#unixmacos  
 https://www.samwestby.com/tutorials/rpi-pyenv  
