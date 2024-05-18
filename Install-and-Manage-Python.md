@@ -1,30 +1,29 @@
-How to install a specific version of Python to the RPi and manage it accordingly.
+# Introduction
+* How do I install a specific version of Python?
+* How do I install and manage multiple different versions of Python?
+* How should I use and manage virtual environments?
 
-Example: I have a project that needs Python 3.7.8 to run properly but the RPi only comes with Python 3.9.2 by default. How do I install and use Python 3.7.8?
+Example:  
+I have a project that needs Python 3.7.8 to run properly but the RPi only comes with Python 3.9.2 by default. How do I install and use Python 3.7.8?
 
 # pyenv
-On Linux, "pyenv" seems to be the preferred method of installing python. It provides several major functions in one package:
+On Linux, "pyenv" is the preferred method of installing Python. It provides several major functions in one package:
 1. Installation and management of multiple python versions.
-0. Creation of virtual environments.
+0. Creation and management of virtual environments.
 
-[Great intro to pyenv](https://realpython.com/intro-to-pyenv/).
+[Here](https://realpython.com/intro-to-pyenv/) is a more in depth into to pyenv.
 
-## Install dependencies:
-These are the packages that you need to build python from source (which are what pyenv will use).
+## Install Dependencies
+The OS needs some additional packages to build pyenv from source.
 
-Threw an error about something. This command is from the intro to pyenv from RealPython [here](https://realpython.com/intro-to-pyenv/).
-```
-sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
-```
-
-Worked. This command list is from Sam Westby's [site](https://www.samwestby.com/tutorials/rpi-pyenv) with similar instructions.
+This command list is from Sam Westby's [site](https://www.samwestby.com/tutorials/rpi-pyenv) with similar instructions.
 ```
 sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev openssl libgdbm-dev lzma lzma-dev tcl-dev libxml2-dev libxmlsec1-dev
 ```
 
-I still haven't figure out why one works and the other tossed an error. They're pretty similar and share a lot of overlap from the two commands.
+Note that the command list from the RealPython intro had some issues and tossed an error. I still haven't figure out why one works and the other didn't, so I recommend using the above command list and not the one pointed to in the otherwise excellent intro from RealPython.
 
-## Install pyenv:
+## Install pyenv
 ```
 curl https://pyenv.run | bash
 ```
@@ -57,22 +56,22 @@ echo ''[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.ba
 echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
 ```
 
-## Restart the shell:
+## Restart the shell
 ```
 exec $SHELL
 ```
 
-## Update pyenv:
+## Update pyenv
 ```
 pyenv update
 ```
 
-## See available versions of Python:
+## See available versions of Python
 ```
 pyenv install --list
 ```
 
-## Install specific version of Python:
+## Install specific version of Python
 ```
 pyenv install <python-version>
 ```
@@ -82,18 +81,25 @@ Example:
 pyenv install 3.10.13
 ```
 
-### Note: RPi Zero 2 W vs. Python Version
-The Raspberry Pi Zero 2 W has issues installing certain later versions of Python, possibly due to the amount of memory required for installation. The latest version I was able to install was 3.9.6 - more recent versions caused the system to lock up and required a hard restart. It might be possible to create a "swap" file to handle the memory issues. Not all versions of python have been extensively tested for this compatibility issue. It's also possible this is due to a bad memory card.
+## Python versions vs. RPi hardware
+Depending on the RPi board and the Python version, there could be issues installing certain newer versions of Python, possibly due to the amount of memory required for installation. More recent versions can cause the system to lock up and require a hard restart. If the installation takes a long time (30+ min), or the green status light enters a constant on/off blinking state (~1 blink per second) the system is probably frozen and needs a reboot. 
+
+It might be possible to create a "swap" file to handle the memory issues. Not all versions of python have been extensively tested for this compatibility issue, but here are some combinations I have tested:
+
+| Model | Successfully Installed |
+|-|-|
+| Raspberry Pi Zero 2 W | <= Python 3.9.6 |
+| Raspberry Pi 4B (1 GB) | <= Python 3.11.0 |
 
 ### Note: Numpy and libopenblas library
-I recommend installing "libopenblas" (```sudo apt install libopenblas-dev```). The python numpy package seems to have issues without this library (something about it natively expecting it to be there) and since numpy is used for almost every python tool you'll write, it's good practice to install the library.
+I recommend installing "libopenblas" (```sudo apt install libopenblas-dev```) right off the bat. The python numpy package seems to have issues without this library (something about it natively expecting it to be there) and since numpy is used for almost every python tool you'll write, it's good practice to install the library.
 
-## See all installed versions of Python:
+## See all installed versions of Python
 ```
 pyenv versions
 ```
 
-## Create Virtual Environment:
+## Create Virtual Environment
 ```
 pyenv virtualenv <python-version> <env-name>
 ```
@@ -103,7 +109,7 @@ Example:
 pyenv virtualenv 3.10.13 myEnv
 ```
 
-## Activate Virtual Environment:
+## Activate Virtual Environment
 ```
 pyenv activate <env-name>
 ```
@@ -113,91 +119,22 @@ After activating, you should see the name of the environment appear in the shell
 (myEnv) pi@raspberrypi:~ $
 ```
 
-## Deactivate Virtual Environment:
+## Deactivate Virtual Environment
 ```
 pyenv deactivate
 ```
 Sometimes the virtual environment identifier, ex: (myEnv), fails to disappear when the environment is deactivated. Restarting the shell (described above) should fix this problem.
 
-## List all Virtual Environments:
+## List all Virtual Environments
 ```
 pyenv virtualenvs
 ```
 
-## Delete Virtual Environment:
+## Delete Virtual Environment
 ```
 pyenv virtualenv-delete <env-name>
 ```
 
-## TODO:
-On Windows, this is a trivial process. You go to the Python Foundation website, download and install the specific version of Python you need, and you're done. A folder with the python .exe for that version and all associated files is made at the same location all your other python packages are created. On Linux (RPi) I feel like it should be just as easy, but it just doesn't seem that way. 
-
-New [link](https://cloudcone.com/docs/article/how-to-install-python-3-10-on-debian-11/) to try here.
-
-I may have been over complicating it with this method below. I need to look into this further.
-
-The method referenced [here](https://www.youtube.com/watch?v=QdlopCUuXxw) is the only one that seemed to work for me.
-
-## Access the terminal
-Open a terminal instance.
-
-## Run the easy installer
-```
-$ curl https://pyenv.run | bash
-```
-
-## Add pyenv to .bashrc:
-Edit the .bashrc file with the command prompt.
-```
-$ sudo nano ~/.bashrc
-```
-
-Add the following three lines to the botton of the .bashrc file:
-
-```
-export PATH="$HOME/.pyenv/bin:$PATH"
-eval "$(pyenv init --path)"
-eval "$(pyenv virtualenv-init -)"
-```
-
-## Restart the terminal
-```
-$ exec $SHELL
-```
-
-## Install system packages
-``` 
-$ sudo apt-get install --yes libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libgdbm-dev lzma lzma-dev tcl-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev wget curl make build-essential openssl
-```
-
-## Update pyenv
-```
-$ pyenv update
-```
-
-## Install python versions
-```
-$ pyenv install --list
-$ pyenv install <Your python version>
-```
-
-Example:
-```
-pyenv install 3.7.8
-```
-
-## Set python version
-```
-$ pyenv local 3.7.12
-```
-or
-```
-$ pyenv shell 3.7.12
-```
-or
-```
-$ pyenv global 3.7.12
-```
 
 ## To uninstall (in case you followed along and changed your mind)
 ```
