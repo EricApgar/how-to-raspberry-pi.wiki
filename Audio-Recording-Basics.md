@@ -133,6 +133,10 @@ In principle there is a tradeoff between quality and speed that you will have to
 ## Playback
 To play recorded audio, use the "aplay" command in much the same way as "arecord" by specifying the hardware device that you want to play audio through.
 
+```
+aplay --device=plughw:1,0 test.wav
+```
+
 It is important to note that often the gain (i.e. volume level) for playback is sometimes set to 0 by default for audio devices which would result in no noise when played. To adjust the gain (and many other hardware settings) for your audio hardware, use alsamixer.
 
 ```
