@@ -106,12 +106,12 @@ It might be possible to create a "swap" file to handle the memory issues. Not al
 pyenv versions
 ```
 
-## Uninstall Python version
+### Uninstall Python version
 ```
 pyenv uninstall <python-version>
 ```
 
-## Create Virtual Environment
+### Create Virtual Environment
 ```
 pyenv virtualenv <python-version> <env-name>
 ```
@@ -121,7 +121,7 @@ Example:
 pyenv virtualenv 3.10.13 myEnv
 ```
 
-## Activate Virtual Environment
+### Activate Virtual Environment
 ```
 pyenv activate <env-name>
 ```
@@ -131,18 +131,18 @@ After activating, you should see the name of the environment appear in the shell
 (myEnv) pi@raspberrypi:~ $
 ```
 
-## Deactivate Virtual Environment
+### Deactivate Virtual Environment
 ```
 pyenv deactivate
 ```
 Sometimes the virtual environment identifier, ex: (myEnv), fails to disappear when the environment is deactivated. Restarting the shell (described above) should fix this problem.
 
-## List all Virtual Environments
+### List all Virtual Environments
 ```
 pyenv virtualenvs
 ```
 
-## Delete Virtual Environment
+### Delete Virtual Environment
 ```
 pyenv virtualenv-delete <env-name>
 ```
