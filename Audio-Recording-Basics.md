@@ -33,7 +33,7 @@ The audio HAT's will have a seperate input for power. The HAT will likely only r
 
 Connect your microphone device and power on the RPi.
 
-If you're using a USB Microphone, skip to the [Audio Recording Basics](#Audio-Recording-Basics).
+If you're using a USB Microphone, skip to the [Recording Basics](#Recording-Basics).
 
 ## Install the HAT Drivers
 There are a couple of slightly different driver sets for running the HAT's. For background knowledge, these differences are explained below but if you just want to get things working then jump to the actual [installation](#Seeed-Hat-Driver-Installation).
@@ -74,7 +74,7 @@ arecord -l
 
 You should see something like "seeed2micvoicec" listed under the recording devices.
 
-# <a name="Audio-Recording-Basics"></a>Audio Recording Basics
+# <a name="Recording-Basics"></a>Recording Basics
 Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
 
 ## List all Playback Devices
