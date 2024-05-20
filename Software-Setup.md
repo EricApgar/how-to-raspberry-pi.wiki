@@ -1,5 +1,5 @@
 # Introduction
-The first time that you connect to the RPi, there are some recommended setup steps that will help you use the RPi to its full potential.
+The first time that you connect to the RPi, there are some recommended setup steps that will help you use the RPi to its full potential. These steps are all optional but they're part of the procedure I personally run every time I get a new Pi.
 
 ## Update the System
 
@@ -15,7 +15,7 @@ The RPi should come with a version of Python installed by default, but it's like
 Install pyenv to manage multiple versions of python [here](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Install-and-Manage-Python).
 
 ## Set up SSH Key
-This step is optional, but if you plan to use GitHub for managing repositories I recommend setting up an SSH key that can connect your RPi to your GitHub account.
+If you plan to use GitHub for managing repositories, I recommend setting up an SSH key that can connect your RPi to your GitHub account.
 
 If for some reason ssh isn't installed (should be installed by default on Raspberry Pi OS) then install ssh:
 ```
