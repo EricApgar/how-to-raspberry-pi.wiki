@@ -72,9 +72,12 @@ pi@raspberrypi:~ $
 ```
 
 ## Connect via SSH in Microsoft Visual Studio Code
-As a side note, on newer models of the RPi (possibly >= Model 4) VS Code can connect via SSH. For someone doing development work, this is really nice as it gives a much smoother connection (no Desktop Interface rendering required) as well as access to a great IDE for writing software.
+As a side note, on newer models of the RPi (possibly >= Model 4) VS Code can connect via SSH. See [here](https://code.visualstudio.com/docs/remote/ssh) for instructions. For someone doing development work, this is really nice as it gives a much smoother connection (no Desktop Interface rendering required) as well as access to a great IDE for writing software.
 
-If you already have VNC enabled or you don't care about the desktop interface, this is a great option. I typically connect once through PuTTY SSH to enable VNC, and then from there on connect through VS Code SSH when I need to actually write software on the RPi.
+If you already have VNC enabled or you don't care about the desktop interface, this is a great option. I typically connect once through PuTTY SSH to enable VNC, and then from there on connect via:
+1. VNC: when I need to navigate the folder structures or interact with applications via the RPi desktop. 
+0. VS Code SSH: when I need to actually write software in a repo on the RPi.
+    * Note that certain Pi models (RPi Zero 2 W) may have issues with VS Code SSH. I was trying to install packages on the RPi Zero 2 W while SSH-ing through VS Code and the Pi was crashing. Switching to VNC to install seemed to fix the issue.
 
 ## Connect via VNC
 Once you have connected to the RPi terminal via PuTTY, it's time to turn on VNC.
