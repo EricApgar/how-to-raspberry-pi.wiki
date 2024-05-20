@@ -47,7 +47,8 @@ For reference, here are the HAT instructions for Adafruit and Seeed Studio:
 * [Adafruit HAT Instructions](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup)
 * [Seeed Studio HAT Instructions](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT_Raspberry/)
 
-Open a command window in the Home location (```cd ~```).
+### Driver Installation
+Open a command window in the Home location (```cd ~```). From, run either of the appropriate driver commands for the specific HAT. The only difference between these two drivers set is that the Adafruit bonnet requires a specific branch of the drivers repo. This is a single line difference in the form of a checkout command. I did test this and confirmed that the Adafruit bonnet will not work (it returns some hardware errors) unless it has the specified branch checked out.
 
 ### <a name="Seeed-Hat-Driver-Installation"></a>Seeed Studio 2-mic HAT
 ```
