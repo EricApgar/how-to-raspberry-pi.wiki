@@ -36,7 +36,7 @@ Connect your microphone device and power on the RPi.
 If you're using a USB Microphone, skip to the [Audio Recording Basics](#Audio-Recording-Basics).
 
 ## Install the HAT Drivers
-There are a couple of slightly different driver sets for running the HAT's. For background knowledge, these differences are explained below but if you just want to get things working then jump to [Install the HAT drivers](#Install-the-HAT-drivers).
+There are a couple of slightly different driver sets for running the HAT's. For background knowledge, these differences are explained below but if you just want to get things working then jump to the actual [installation](#Seeed-Hat-Driver-Installation).
 
 ### Background
 Seeed Studio and Adafruit both make a HAT that seems to be nearly identical and based on the same architecture. Seeed Studio has a driver repository on GitHub, but it seems like it hasn't been updated in a while. That's not necessarily bad since it could mean that either everything is working and in a stable point, or it could mean that they've stopped developing the project.
@@ -47,11 +47,22 @@ For reference, here are the HAT instructions for Adafruit and Seeed Studio:
 * [Adafruit HAT Instructions](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup)
 * [Seeed Studio HAT Instructions](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT_Raspberry/)
 
-### <a name="Install-the-HAT-drivers"></a>Install the HAT drivers
+
 Open a command window in the Home location (```cd ~```).
+
+### <a name="Seeed-Hat-Driver-Installation"></a>Seeed Studio 2-mic HAT Drivers
 ```
 git clone https://github.com/HinTak/seeed-voicecard
 cd seeed-voicecard
+sudo ./install.sh
+sudo reboot
+```
+
+### <a name="Adafruit-Hat-Driver-Installation"></a>Adafruit 2-mic Voice Bonnet
+```
+git clone https://github.com/HinTak/seeed-voicecard
+cd seeed-voicecard
+git checkout v6.6
 sudo ./install.sh
 sudo reboot now
 ```
