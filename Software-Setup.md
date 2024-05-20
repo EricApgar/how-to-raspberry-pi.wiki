@@ -15,7 +15,7 @@ The RPi should come with a version of Python installed by default, but it's like
 Install pyenv to manage multiple versions of python [here](https://github.com/EricApgar/raspberry-pi-how-to/wiki/Install-and-Manage-Python).
 
 ## Set up SSH Key
-If you plan to use GitHub for managing repositories, I recommend setting up an SSH key that can connect your RPi to your GitHub account.
+This step is optional, but if you plan to use GitHub for managing repositories I recommend setting up an SSH key that can connect your RPi to your GitHub account.
 
 If for some reason ssh isn't installed (should be installed by default on Raspberry Pi OS) then install ssh:
 ```
