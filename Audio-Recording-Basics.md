@@ -125,12 +125,12 @@ The final argument is the path to the save file ("test.wav").
 
 [Here](https://www.geeksforgeeks.org/arecord-command-in-linux-with-examples/) is a more comprehensive list of different parameters that can be adjusted.
 
-## Sound Quality
+# Sound Quality
 I played around with the format and rate parameters. The single biggest impact on sound quality was definitely the rate. The default recording rate is 8000 Hz and there is a noticeable increase in quality moving up to 16000 Hz, and again to 32000 Hz. The tradeoff is probably a slower processing time (doubling the rate should double the data) downstream for your application. For example, a real-time voice to text transcriber might take longer if it has to use a 32000 Hz sample compared to an 8000 Hz because of the extra sound bytes that need to be handled, but I haven't tested this.
 
 In principle there is a tradeoff between quality and speed that you will have to balance for your individual project needs. Typically, 16000 Hz is a safe compromise for sampling rate.
 
-## Playback
+## Playback Basics
 To play recorded audio, use the "aplay" command in much the same way as "arecord" by specifying the hardware device that you want to play audio through.
 
 ```
