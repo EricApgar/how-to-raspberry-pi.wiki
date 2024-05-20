@@ -91,6 +91,7 @@ Example:
 pyenv install 3.10.13
 ```
 
+---
 ## Python versions vs. RPi hardware
 Depending on the RPi board and the Python version, there could be issues installing certain newer versions of Python, possibly due to the amount of memory required for installation. More recent versions can cause the system to lock up and require a hard restart. If the installation takes a long time (30+ min), or the green status light enters a constant on/off blinking state (~1 blink per second) the system is probably frozen and needs a reboot. 
 
@@ -100,8 +101,9 @@ It might be possible to create a "swap" file to handle the memory issues. Not al
 |-|-|
 | Raspberry Pi Zero 2 W | <= Python 3.9.6 |
 | Raspberry Pi 4B (1 GB) | <= Python 3.11.0 |
+---
 
-## See all installed versions of Python
+### See all installed versions of Python
 ```
 pyenv versions
 ```
