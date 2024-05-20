@@ -64,20 +64,24 @@ echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
 exec $SHELL
 ```
 
+You are now ready to use pyenv.
+
+## Using pyenv
+
 ## Command List
 The basic commands for using pyenv are described below, but the complete list of commands is referenced in the pyenv repo [here](https://github.com/pyenv/pyenv/blob/master/COMMANDS.md).
 
-## Update pyenv
+### Update pyenv
 ```
 pyenv update
 ```
 
-## See available versions of Python
+### See available versions of Python
 ```
 pyenv install --list
 ```
 
-## Install specific version of Python
+### Install specific version of Python
 ```
 pyenv install <python-version>
 ```
