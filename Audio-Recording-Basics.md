@@ -130,7 +130,7 @@ I played around with the format and rate parameters. The single biggest impact o
 
 In principle there is a tradeoff between quality and speed that you will have to balance for your individual project needs. Typically, 16000 Hz is a safe compromise for sampling rate.
 
-## Playback Basics
+# Playback Basics
 To play recorded audio, use the "aplay" command in much the same way as "arecord" by specifying the hardware device that you want to play audio through.
 
 ```
