@@ -47,10 +47,9 @@ For reference, here are the HAT instructions for Adafruit and Seeed Studio:
 * [Adafruit HAT Instructions](https://learn.adafruit.com/adafruit-voice-bonnet/audio-setup)
 * [Seeed Studio HAT Instructions](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT_Raspberry/)
 
-
 Open a command window in the Home location (```cd ~```).
 
-### <a name="Seeed-Hat-Driver-Installation"></a>Seeed Studio 2-mic HAT Drivers
+### <a name="Seeed-Hat-Driver-Installation"></a>Seeed Studio 2-mic HAT
 ```
 git clone https://github.com/HinTak/seeed-voicecard
 cd seeed-voicecard
