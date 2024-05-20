@@ -63,7 +63,6 @@ arecord -l
 
 You should see something like "seeed2micvoicec" listed under the recording devices.
 
-
 # <a name="Audio-Recording-Basics"></a>Audio Recording Basics
 Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
 
