@@ -149,9 +149,9 @@ The navigation through the alsamixer menu should be fairly straightforward: use 
 
 # Supplemental Notes:
 
-All the following are notes on setting the a specific audio device as the default for the RPi. I had issues with these instructions and I'm not sure they're actually needed but they're here for posterity.
+## TODO: THIS SECTION IS A WORK IN PROGRESS
 
-TODO: Clean these up or remove.
+All the following are notes on setting the a specific audio device as the default for the RPi. I had issues with these instructions and I'm not sure they're actually needed but they're here for posterity.
 
 ### Enabling Recording Device Hardware:
 The following information generated from Chat GPT4.
