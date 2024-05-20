@@ -1,4 +1,7 @@
 # Introduction
+
+The RPi by default will come with some version of Python, but if you're going to be doing any work at all in Python, it's highly recommended to use virtual environments and have some way to manage multiple Python versions. This section will address the following:
+
 * How do I install a specific version of Python?
 * How do I install and manage multiple different versions of Python?
 * How should I use and manage virtual environments?
