@@ -38,6 +38,17 @@ https://docs.edgeimpulse.com/docs/run-inference/linux-eim-executable
 edge-impulse-linux-runner
 ```
 
+Download the model directly to your device to be used in a python script.
+```
+edge-impulse-linux-runner --download modelfile.eim
+```
+
+Run the model in a classify loop:
+```
+python classify.py modelfile.eim <recording device>
+```
+
+
 ## Install the Edge Impulse SDK
 This will let you use the model as part of a larger python project.
 [Install Edge Impulse SDK](https://docs.edgeimpulse.com/docs/tools/edge-impulse-for-linux/linux-python-sdk)
