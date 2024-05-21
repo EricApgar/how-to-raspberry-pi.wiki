@@ -26,6 +26,8 @@ This will connect the device to your Edge Impulse account to allow you to collec
 edge-impulse-linux --disable-camera
 ```
 
+You will be prompted for an email and password that you use to sign in to your Edge Impulse account.
+
 ## Train
 On Edge Impulse, you can select the device and start recording samples through your connected device.
 
