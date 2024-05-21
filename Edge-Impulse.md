@@ -10,7 +10,7 @@ You need to make an Edge Impulse account (free and easy). The principle is that 
 
 [Edge Impulse Guide](https://docs.edgeimpulse.com/docs/edge-ai-hardware/cpu/raspberry-pi-4)
 
-On Raspberry Pi Zero 2 W:
+On Raspberry Pi 4B (1 GB):
 ```
 sudo apt update
 curl -sL https://deb.nodesource.com/setup_20.x | sudo bash -
