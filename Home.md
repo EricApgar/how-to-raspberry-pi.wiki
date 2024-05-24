@@ -6,4 +6,4 @@ The pages in the Quick Start section are a good place to start. It will link to 
 
 This guide is my own database of knowledge for setting up and using a Raspberry Pi from scratch.
 
-The Raspberry Pi Foundation has an excellent beginner's guide to the first time setup [here](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up/0).
+The Raspberry Pi Foundation has an excellent beginner's guide to the first time setup [here](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up/0). There is a lot of crossover between their guide and this one.
