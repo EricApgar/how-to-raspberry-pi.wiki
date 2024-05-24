@@ -50,7 +50,7 @@ sudo apt install rpi-imager
 
 Note that the most recent version on Linux may not be the most recent release on GitHub. Linux distributions like Mint prioritize stability, so they typically do not immediately update to the latest version of a software package. Instead, they continue to provide a version that has been tested and deemed stable for their release cycle.
 
-To install the latest from the RPi Imager GitHub release page [here](https://github.com/raspberrypi/rpi-imager/releases), do the following:
+If you want to install the latest from the RPi Imager GitHub release page [here](https://github.com/raspberrypi/rpi-imager/releases), do the following:
 ```
 wget [URL to .deb file]
 sudo dpkg -i [Downloaded .deb file]
