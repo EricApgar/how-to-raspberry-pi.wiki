@@ -74,6 +74,20 @@ arecord -l
 
 You should see something like "seeed2micvoicec" listed under the recording devices.
 
+
+## PyAudio
+While not part of the drivers needed to use the microphone, it's recommended to install some system packages that will let you use the Python "PyAudio" library since there's a good chance that any Python program doing audio is going to use "PyAudio". Without installing these, you'll get a "portaudio" error when attempting to ```pip install pyaudio```. 
+
+Install portaudio packages.
+```
+sudo apt install portaudio19-dev python3-pyaudio
+```
+
+For the same reasons, install "ffmpeg". This will let you load and transcribe a .flac file which is a common audio file type.
+```
+sudo apt install ffmpeg
+```
+
 # <a name="Recording-Basics"></a>Recording Basics
 Before connecting any device, look at the current options for recording and playing audio. Connected audio hardware can be named non-intuitively so it helps to see all the devices before connecting anything so that added hardware is more obvious.
 
@@ -124,19 +138,6 @@ arecord --device=plughw:1,0 --duration=5 --format=S16_LE --rate=16000 test.wav
 The final argument is the path to the save file ("test.wav").
 
 [Here](https://www.geeksforgeeks.org/arecord-command-in-linux-with-examples/) is a more comprehensive list of different parameters that can be adjusted.
-
-## PyAudio
-While not part of the drivers needed to use the microphone, it's recommended to install some system packages that will let you use the Python "PyAudio" library since there's a good chance that any Python program doing audio is going to use "PyAudio". Without installing these, you'll get a "portaudio" error when attempting to ```pip install pyaudio```. 
-
-Install portaudio packages.
-```
-sudo apt install portaudio19-dev python3-pyaudio
-```
-
-For the same reasons, install "ffmpeg". This will let you load and transcribe a .flac file which is a common audio file type.
-```
-sudo apt install ffmpeg
-```
 
 # Sound Quality
 I played around with the format and rate parameters. The single biggest impact on sound quality was definitely the rate. The default recording rate is 8000 Hz and there is a noticeable increase in quality moving up to 16000 Hz, and again to 32000 Hz. The tradeoff is probably a slower processing time (doubling the rate should double the data) downstream for your application. For example, a real-time voice to text transcriber might take longer if it has to use a 32000 Hz sample compared to an 8000 Hz because of the extra sound bytes that need to be handled, but I haven't tested this.
