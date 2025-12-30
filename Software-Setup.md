@@ -24,7 +24,7 @@ sudo apt install ssh
 
 Create an ssh key:
 ```
-ssh-keygen -t rsa
+ssh-keygen -t ed25519 -C "<Tag for key>"
 ```
 It will likely prompt for a location to store the key and a password for the key. You can hit enter several times to keep the default file location (/home/pi/.ssh/) and have no password on the ssh key (recommended - passwords aren't really needed as long as you don't post your key somewhere public).
 
