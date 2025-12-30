@@ -9,6 +9,11 @@ The RPi by default will come with some version of Python, but if you're going to
 Example:  
 I have a project that needs Python 3.7.8 to run properly but the RPi only comes with Python 3.9.2 by default. How do I install and use Python 3.7.8?
 
+# uv
+TODO: Point to notes on uv for Python management.
+
+## EVERYTHING BELOW HERE ON PYENV IS OBSOLETE
+
 # pyenv
 On Linux, "pyenv" is the preferred method of installing Python. It provides several major functions in one package:
 1. Installation and management of multiple python versions.
