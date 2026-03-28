@@ -1,8 +1,6 @@
 Pyenv is now replaced by uv, which I have found to be better in every way. These pyenv notes are tracked for historical reasons.
 
 # pyenv
-
-# pyenv
 On Linux, "pyenv" is the preferred method of installing Python. It provides several major functions in one package:
 1. Installation and management of multiple python versions.
 0. Creation and management of virtual environments.
