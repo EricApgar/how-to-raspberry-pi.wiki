@@ -10,4 +10,4 @@ Example:
 I have a project that needs Python 3.7.8 to run properly but the RPi only comes with Python 3.9.2 by default. How do I install and use Python 3.7.8?
 
 # uv
-Instructions on working with [uv](https://github.com/EricApgar/how-to-python/wiki/Package-Management-with-uv).
+uv is the best way to install and manage Python on Linux or Windows. See instructions on working with uv [here](https://github.com/EricApgar/how-to-python/wiki/Package-Management-with-uv).
